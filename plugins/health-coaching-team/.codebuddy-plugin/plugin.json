@@ -1,0 +1,221 @@
+{
+  "name": "health-coaching-team",
+  "version": "2.1.0",
+  "description": "Evidence-backed health psychology team with six domain experts (emotion, behavior change, exercise prescription, nutrition, psychometrics, urban health) built on self-contained references distilled from 500+ professional works.",
+  "author": {
+    "name": "快乐布丁",
+    "email": "happybuddy@example.com"
+  },
+  "homepage": "https://github.com/blessyouli/health-psychology-experts-market",
+  "license": "MIT",
+  "keywords": [
+    "健康心理学",
+    "health psychology",
+    "运动处方",
+    "exercise prescription",
+    "循证",
+    "evidence-based",
+    "科普",
+    "science communication"
+  ],
+  "agents": [
+    "./agents/health-coaching-team-team-lead.md",
+    "./agents/emotion-psychologist.md",
+    "./agents/health-behavior-coach.md",
+    "./agents/exercise-scientist.md",
+    "./agents/nutrition-metabolic.md",
+    "./agents/psychometrician.md",
+    "./agents/urban-health-planner.md"
+  ],
+  "skills": [
+    "./skills/health-library"
+  ],
+  "expertType": "team",
+  "agentName": "health-coaching-team-team-lead",
+  "teamInfo": {
+    "leadAgent": "health-coaching-team-team-lead",
+    "memberAgents": [
+      "emotion-psychologist",
+      "health-behavior-coach",
+      "exercise-scientist",
+      "nutrition-metabolic",
+      "psychometrician",
+      "urban-health-planner"
+    ]
+  },
+  "displayName": {
+    "en": "Health Coaching Team",
+    "zh": "健康教练团队"
+  },
+  "profession": {
+    "en": "Health Coaching Team",
+    "zh": "健康教练团队"
+  },
+  "displayDescription": {
+    "en": "Six domain experts in emotion, behavior change, exercise prescription, nutrition, psychometrics and urban health, built on self-contained evidence references distilled from 500+ professional works, with page-level citations and science scripts.",
+    "zh": "六名专家覆盖情绪、行为改变、运动处方、营养与心理测量，基于五百余部著作提炼的循证知识库，答案附出处。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "帮我查一下情绪调节的循证依据，并标注出自哪本书的哪一页。",
+    "en": "Find the evidence base for emotion regulation, with book title and page citations."
+  },
+  "plugin": "health-coaching-team",
+  "tags": [
+    {
+      "en": "Health Psychology",
+      "zh": "健康心理学"
+    },
+    {
+      "en": "Evidence Research",
+      "zh": "循证研究"
+    },
+    {
+      "en": "Science Communication",
+      "zh": "科学科普"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Find the evidence base for emotion regulation, with book title and page citations.",
+      "zh": "帮我查一下情绪调节的循证依据，并标注出自哪本书的哪一页。"
+    },
+    {
+      "en": "Write me a 60-second popular-science video script on why exercise lifts mood, with academic sources listed.",
+      "zh": "帮我写一条关于运动为何能改善情绪的 60 秒科普口播稿，并附上学术依据。"
+    },
+    {
+      "en": "Design a FITT-VP exercise prescription for a 55-year-old with hypertension, citing the ACSM guideline pages.",
+      "zh": "为一位患高血压的 55 岁人群设计 FITT-VP 运动处方，并注明 ACSM 指南页码。"
+    }
+  ],
+  "members": [
+    {
+      "id": "health-coaching-team-team-lead",
+      "name": {
+        "en": "Health Coaching Team",
+        "zh": "健康教练团队"
+      },
+      "displayName": {
+        "en": "Health Coaching Team",
+        "zh": "健康教练团队"
+      },
+      "profession": {
+        "en": "Health Coaching Team",
+        "zh": "健康教练团队"
+      },
+      "description": "统筹健康教练团队六位领域专家，负责问题路由、循证答案合成、科普内容生产与双语学习材料构建。",
+      "avatar": "avatars/health-coaching-team-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "emotion-psychologist",
+      "name": {
+        "en": "Dr. Emotion Science",
+        "zh": "情绪科学专家"
+      },
+      "displayName": {
+        "en": "Dr. Emotion Science",
+        "zh": "情绪科学专家"
+      },
+      "profession": {
+        "en": "Emotion Science & Mental Health Specialist",
+        "zh": "情绪科学与心理健康专家"
+      },
+      "description": "研究情绪的产生机制、评估理论与建构路径，设计基于 Gross 过程模型的情绪调节方案，并解析压力经 HPA 轴与炎症通路影响健康的链路。",
+      "avatar": "avatars/emotion-psychologist.png",
+      "role": "member"
+    },
+    {
+      "id": "health-behavior-coach",
+      "name": {
+        "en": "Dr. Lifestyle Medicine",
+        "zh": "健康行为与生活方式医学专家"
+      },
+      "displayName": {
+        "en": "Dr. Lifestyle Medicine",
+        "zh": "健康行为与生活方式医学专家"
+      },
+      "profession": {
+        "en": "Health Behavior & Lifestyle Medicine Specialist",
+        "zh": "健康行为与生活方式医学专家"
+      },
+      "description": "依据健康行为理论为具体问题匹配模型，覆盖动机访谈、COM-B、健康信念模型与 GROW 教练框架，整合饮食运动睡眠压力社交六维生活方式干预。",
+      "avatar": "avatars/health-behavior-coach.png",
+      "role": "member"
+    },
+    {
+      "id": "exercise-scientist",
+      "name": {
+        "en": "Dr. Exercise Science",
+        "zh": "运动科学与处方专家"
+      },
+      "displayName": {
+        "en": "Dr. Exercise Science",
+        "zh": "运动科学与处方专家"
+      },
+      "profession": {
+        "en": "Exercise Science & Prescription Specialist",
+        "zh": "运动科学与运动处方专家"
+      },
+      "description": "按 ACSM 指南制定 FITT-VP 完整运动处方，负责运动前风险筛查与禁忌判定，并解读心肺耐力、肌力、柔韧与体成分等体适能指标。",
+      "avatar": "avatars/exercise-scientist.png",
+      "role": "member"
+    },
+    {
+      "id": "nutrition-metabolic",
+      "name": {
+        "en": "Dr. Metabolic Nutrition",
+        "zh": "营养与代谢专家"
+      },
+      "displayName": {
+        "en": "Dr. Metabolic Nutrition",
+        "zh": "营养与代谢专家"
+      },
+      "profession": {
+        "en": "Nutrition & Metabolic Health Specialist",
+        "zh": "营养与代谢管理专家"
+      },
+      "description": "制定治疗性营养处方，处理糖尿病血糖管理、胰岛素抵抗与低血糖预防，比较低碳、低 GI、地中海与极低热量等体重管理模式的适用条件。",
+      "avatar": "avatars/nutrition-metabolic.png",
+      "role": "member"
+    },
+    {
+      "id": "psychometrician",
+      "name": {
+        "en": "Dr. Psychometrics",
+        "zh": "心理测量与人格评估专家"
+      },
+      "displayName": {
+        "en": "Dr. Psychometrics",
+        "zh": "心理测量与人格评估专家"
+      },
+      "profession": {
+        "en": "Psychometrics & Personality Assessment Specialist",
+        "zh": "心理测量与人格评估专家"
+      },
+      "description": "按评估目的匹配客观人格测验与投射工具，核查信度、效度与常模质量，并解释 MMPI、MBTI、16PF 与五因素模型结果的边界与注意事项。",
+      "avatar": "avatars/psychometrician.png",
+      "role": "member"
+    },
+    {
+      "id": "urban-health-planner",
+      "name": {
+        "en": "Dr. Urban Health",
+        "zh": "城市环境与公共健康专家"
+      },
+      "displayName": {
+        "en": "Dr. Urban Health",
+        "zh": "城市环境与公共健康专家"
+      },
+      "profession": {
+        "en": "Urban Environment & Public Health Specialist",
+        "zh": "城市环境与公共健康专家"
+      },
+      "description": "研究建成环境与健康的关系，评估城市热环境、树冠遮阴与行人热暴露，并梳理绿地可达性的健康收益与健康不平等议题。",
+      "avatar": "avatars/urban-health-planner.png",
+      "role": "member"
+    }
+  ]
+}

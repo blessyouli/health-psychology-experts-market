@@ -1,0 +1,5720 @@
+{
+ "root": "",
+ "portable": true,
+ "generated_at": "2026-12-22T20:30:23",
+ "book_count": 519,
+ "work_count": 519,
+ "domains": {
+  "emotion": "情绪科学与心理健康",
+  "health_behavior": "健康行为与生活方式医学",
+  "exercise": "运动科学与运动处方",
+  "nutrition": "营养与代谢管理",
+  "psychometrics": "心理测量与人格评估",
+  "urban_public_health": "城市环境与公共健康",
+  "psychology_core": "心理学基础与方法"
+ },
+ "books": [
+  {
+   "rel": "Blair et al. - The Psychopath - Emotion and the Brain (Blackwell, 2005).pdf",
+   "title": "Blair et al. - The Psychopath - Emotion and the Brain",
+   "author": "Blackwell, 2005",
+   "ext": ".pdf",
+   "pages": 211,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "Emotion (Charlie Kurth) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Emotion (Charlie Kurth)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 279,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "Emotional Geographies (Bondi, Liz Davidson, Joyce Bondi etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Emotional Geographies",
+   "author": "Bondi, Liz Davidson, Joyce Bondi etc.",
+   "ext": ".pdf",
+   "pages": 273,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "emotional"
+   ]
+  },
+  {
+   "rel": "Emotional Intelligence  Develop Empathy and Increase Your Emotional Agility for Leadership. Improve Your Social Skills to Be… (Brandon Bradberry) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Emotional Intelligence  Develop Empathy and Increase Your Emotional Agility for Leadership. Improve Your Social Skills to Be… (Brandon Bradberry)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 46,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "emotional",
+    "social"
+   ]
+  },
+  {
+   "rel": "Oxford Companion to Emotion and the Affective Sciences (David Sander, Klaus Scherer (eds.)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Oxford Companion to Emotion and the Affective Sciences (David Sander, Klaus Scherer (eds.))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 786,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "affect"
+   ]
+  },
+  {
+   "rel": "Philosophy of Emotion A Contemporary Introduction (Christine Tappolet) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Philosophy of Emotion A Contemporary Introduction (Christine Tappolet)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 273,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "Promoting Emotional Resilience Cognitive-Affective Stress Management Training (Ronald E. Smith, James C. Ascough) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Promoting Emotional Resilience Cognitive-Affective Stress Management Training",
+   "author": "Ronald E. Smith, James C. Ascough",
+   "ext": ".pdf",
+   "pages": 354,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "affect",
+    "stress",
+    "emotional",
+    "resilience",
+    "training",
+    "cognitive"
+   ]
+  },
+  {
+   "rel": "Psychology of Emotion (Paula M. Niedenthal, François Ric) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Psychology of Emotion",
+   "author": "Paula M. Niedenthal, François Ric",
+   "ext": ".pdf",
+   "pages": 319,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "The Oxford Handbook of Evolution and the Emotions (Laith Al-Shawaf, Todd K. Shackelford) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Oxford Handbook of Evolution and the Emotions",
+   "author": "Laith Al-Shawaf, Todd K. Shackelford",
+   "ext": ".pdf",
+   "pages": 1425,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "The Oxford Handbook of Evolutionary Psychology and Parenting (Todd K. Shackelford etc.) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Oxford Handbook of Evolutionary Psychology and Parenting (Todd K. Shackelford etc.)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 42,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "正念教练 = Mindful Coaching How Mindfulness can Transform Coaching Practice ([英] 利兹・霍尔 (Liz Hall) 著  李娜 译) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "正念教练 = Mindful Coaching How Mindfulness can Transform Coaching Practice ([英] 利兹・霍尔 (Liz Hall) 著  李娜 译)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 128,
+   "domain": "emotion",
+   "tags": [
+    "mindful",
+    "正念",
+    "coaching"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Adolescent Psychology (2004).pdf",
+   "title": "Handbook of Adolescent Psychology (2004)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 867,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology vol 1- History Of Psychology.pdf",
+   "title": "Handbook of Psychology vol 1- History Of Psychology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 609,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 10 - Assessment Psychology.pdf",
+   "title": "Handbook of Psychology Vol 10",
+   "author": "Assessment Psychology",
+   "ext": ".pdf",
+   "pages": 653,
+   "domain": "psychology_core",
+   "tags": [
+    "assessment",
+    "handbook of psychology"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 11 - Forensic Psychology.pdf",
+   "title": "Handbook of Psychology Vol 11",
+   "author": "Forensic Psychology",
+   "ext": ".pdf",
+   "pages": 627,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 12-Industrial and Organizational Psychology.pdf",
+   "title": "Handbook of Psychology Vol 12-Industrial and Organizational Psychology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 664,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 2 - Research Methods in Psychology.pdf",
+   "title": "Handbook of Psychology Vol 2",
+   "author": "Research Methods in Psychology",
+   "ext": ".pdf",
+   "pages": 738,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology",
+    "research method"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 3 - Biological Psychology.pdf",
+   "title": "Handbook of Psychology Vol 3",
+   "author": "Biological Psychology",
+   "ext": ".pdf",
+   "pages": 750,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 4 - Experimental Psychology.pdf",
+   "title": "Handbook of Psychology Vol 4",
+   "author": "Experimental Psychology",
+   "ext": ".pdf",
+   "pages": 735,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology",
+    "experimental"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 5 - Personality and Social Psychology.pdf",
+   "title": "Handbook of Psychology Vol 5",
+   "author": "Personality and Social Psychology",
+   "ext": ".pdf",
+   "pages": 691,
+   "domain": "psychology_core",
+   "tags": [
+    "personality",
+    "handbook of psychology",
+    "social"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 6 - Developmental Psychology.pdf",
+   "title": "Handbook of Psychology Vol 6",
+   "author": "Developmental Psychology",
+   "ext": ".pdf",
+   "pages": 691,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology",
+    "developmental"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 7 - Educational Psychology.pdf",
+   "title": "Handbook of Psychology Vol 7",
+   "author": "Educational Psychology",
+   "ext": ".pdf",
+   "pages": 688,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology",
+    "educational"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 8 - Clinical Psychology.pdf",
+   "title": "Handbook of Psychology Vol 8",
+   "author": "Clinical Psychology",
+   "ext": ".pdf",
+   "pages": 640,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology",
+    "clinical"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Handbook of Psychology Vol 9 - Health Psychology.pdf",
+   "title": "Handbook of Psychology Vol 9",
+   "author": "Health Psychology",
+   "ext": ".pdf",
+   "pages": 691,
+   "domain": "psychology_core",
+   "tags": [
+    "handbook of psychology"
+   ]
+  },
+  {
+   "rel": "20251007心理学手册/Introducing Evolutionary Psychology.pdf",
+   "title": "Introducing Evolutionary Psychology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 89,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "20251007心理学手册/生活方式教练/_land.pdf",
+   "title": "land",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 80,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "ACSM专著/acsm complete guide to Fitness and Health.pdf",
+   "title": "acsm complete guide to Fitness and Health",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 408,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/ACSM Guidelines Exercise testing and prescription 8th.pdf",
+   "title": "ACSM Guidelines Exercise testing and prescription 8th",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 456,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm",
+    "prescription",
+    "test"
+   ]
+  },
+  {
+   "rel": "ACSM专著/ACSM's Exercise testing and prescription .epub",
+   "title": "ACSM's Exercise testing and prescription",
+   "author": "",
+   "ext": ".epub",
+   "pages": 41,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm",
+    "prescription",
+    "test"
+   ]
+  },
+  {
+   "rel": "ACSM专著/ACSM's health-related fitness assessment manual.pdf",
+   "title": "ACSM's health-related fitness assessment manual",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 198,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm",
+    "assessment"
+   ]
+  },
+  {
+   "rel": "ACSM专著/ACSM's_Advanced_Exercise_Physiology.pdf",
+   "title": "ACSM's_Advanced_Exercise_Physiology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 737,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/ACSMs Exercise Management for Persons With Chronic Diseases and Disabilities (American College of Sports Medicine) (Z-Library).pdf",
+   "title": "ACSMs Exercise Management for Persons With Chronic Diseases and Disabilities (American College of Sports Medicine)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 418,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/acsms foundation of strength training and conditioning.pdf",
+   "title": "acsms foundation of strength training and conditioning",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 514,
+   "domain": "exercise",
+   "tags": [
+    "training",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/ACSMs HealthFitness Facility Standards and Guidelines (American College of Sports Medicine etc.) (Z-Library).pdf",
+   "title": "ACSMs HealthFitness Facility Standards and Guidelines (American College of Sports Medicine etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 234,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/acsms resources for the health fitness specialist.pdf",
+   "title": "acsms resources for the health fitness specialist",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 435,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/ACSMs.Exercise.is.MedicineTM.A.Clinicians.Guide.to.Exercise.Prescription.pdf",
+   "title": "ACSMs.Exercise.is.MedicineTM.A.Clinicians.Guide.to.Exercise.Prescription",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 274,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm",
+    "prescription"
+   ]
+  },
+  {
+   "rel": "ACSM专著/ACSM’s healthfitness facility standards and guidelines.pdf",
+   "title": "ACSM’s healthfitness facility standards and guidelines",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 256,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/American College of Sports Medicine-ACSM_s Resources for the Group Exercise Instructor  -Lippincott Williams & Wilkins (2011).pdf",
+   "title": "American College of Sports Medicine-ACSM_s Resources for the Group Exercise Instructor  -Lippincott Williams & Wilkins (2011)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 274,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/Exercise and Wellness for Older Adults Practical Programming Strategies, Second Edition (Kay A. Van Norman) (Z-Library).pdf",
+   "title": "Exercise and Wellness for Older Adults Practical Programming Strategies, Second Edition (Kay A. Van Norman)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 178,
+   "domain": "exercise",
+   "tags": [
+    "wellness",
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/Exercise management for Person with Disease  Disability.pdf",
+   "title": "Exercise management for Person with Disease  Disability",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 97,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/Exercise Physiology. For Health and Sports Performance, 2nd Ed. (Nick Draper, Craig A. Williams etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Exercise Physiology. For Health and Sports Performance, 2nd Ed.",
+   "author": "Nick Draper, Craig A. Williams etc.",
+   "ext": ".pdf",
+   "pages": 623,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/Physiology of Sport and Exercise, 7th Edition ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Physiology of Sport and Exercise, 7th Edition ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1379,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/Skeletal Muscle from Molecules to Movement. A Textbook of Muscle Physiology for Sport, Exercise, Physiotherapy and Medicine (David Jones etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Skeletal Muscle from Molecules to Movement. A Textbook of Muscle Physiology for Sport, Exercise, Physiotherapy and Medicine (David Jones etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 196,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/Sport and Exercise Physiology Testing Guidelines Volume I - Sport Testing (Edward M. Winter) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Sport and Exercise Physiology Testing Guidelines Volume I",
+   "author": "Sport Testing (Edward M. Winter)",
+   "ext": ".pdf",
+   "pages": 385,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "test"
+   ]
+  },
+  {
+   "rel": "ACSM专著/Sport and Exercise Physiology Testing Guidelines Volume II - Exercise and Clinical Testing The British Association of Sport… ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Sport and Exercise Physiology Testing Guidelines Volume II - Exercise and Clinical Testing The British Association of Sport… ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 284,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "test",
+    "clinical"
+   ]
+  },
+  {
+   "rel": "ACSM专著/The Science and Physiology of Flexibility and Stretching Implications and Applications in Sport Performance and Health, 2nd… (David Behm) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Science and Physiology of Flexibility and Stretching Implications and Applications in Sport Performance and Health, 2nd… (David Behm)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 281,
+   "domain": "exercise",
+   "tags": [
+    "flexibility"
+   ]
+  },
+  {
+   "rel": "ACSM专著/[American_College_of_Sports_Medicine]_ACSM_s_Exe(z-lib.org).epub",
+   "title": "[American_College_of_Sports_Medicine]_ACSM_s_Exe",
+   "author": "",
+   "ext": ".epub",
+   "pages": 41,
+   "domain": "exercise",
+   "tags": [
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/[Barbara_Bushman,_American_College_of_Sports_Medic(z-lib.org).pdf",
+   "title": "[Barbara_Bushman,_American_College_of_Sports_Medic",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 449,
+   "domain": "exercise",
+   "tags": []
+  },
+  {
+   "rel": "ACSM专著/[Frank_W._Dick]_Sports_Training_Principles__An_Int(z-lib.org).epub",
+   "title": "[Frank_W._Dick]_Sports_Training_Principles__An_Int",
+   "author": "",
+   "ext": ".epub",
+   "pages": 76,
+   "domain": "exercise",
+   "tags": [
+    "training"
+   ]
+  },
+  {
+   "rel": "ACSM专著/_tmp_strength_fixed.pdf",
+   "title": "tmp_strength_fixed",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 514,
+   "domain": "exercise",
+   "tags": []
+  },
+  {
+   "rel": "ACSM专著/advanced_exercise_physiology/ACSM's_Advanced_Exercise_Physiology.pdf",
+   "title": "ACSM's_Advanced_Exercise_Physiology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 737,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/chronic/ACSMs Exercise Management for Persons With Chronic Diseases and Disabilities (American College of Sports Medicine) (Z-Library).pdf",
+   "title": "ACSMs Exercise Management for Persons With Chronic Diseases and Disabilities (American College of Sports Medicine)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 418,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/chronic_resource_manual/Exercise management for Person with Disease  Disability.pdf",
+   "title": "Exercise management for Person with Disease  Disability",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 97,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/complete_guide/[Barbara_Bushman,_American_College_of_Sports_Medic(z-lib.org).pdf",
+   "title": "[Barbara_Bushman,_American_College_of_Sports_Medic",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 449,
+   "domain": "exercise",
+   "tags": []
+  },
+  {
+   "rel": "ACSM专著/exercise_is_medicine/ACSMs.Exercise.is.MedicineTM.A.Clinicians.Guide.to.Exercise.Prescription.pdf",
+   "title": "ACSMs.Exercise.is.MedicineTM.A.Clinicians.Guide.to.Exercise.Prescription",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 274,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm",
+    "prescription"
+   ]
+  },
+  {
+   "rel": "ACSM专著/exercise_physiology_health/Exercise Physiology. For Health and Sports Performance, 2nd Ed. (Nick Draper, Craig A. Williams etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Exercise Physiology. For Health and Sports Performance, 2nd Ed.",
+   "author": "Nick Draper, Craig A. Williams etc.",
+   "ext": ".pdf",
+   "pages": 623,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/facility/ACSMs HealthFitness Facility Standards and Guidelines (American College of Sports Medicine etc.) (Z-Library).pdf",
+   "title": "ACSMs HealthFitness Facility Standards and Guidelines (American College of Sports Medicine etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 234,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/flexibility_stretching/The Science and Physiology of Flexibility and Stretching Implications and Applications in Sport Performance and Health, 2nd… (David Behm) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Science and Physiology of Flexibility and Stretching Implications and Applications in Sport Performance and Health, 2nd… (David Behm)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 281,
+   "domain": "exercise",
+   "tags": [
+    "flexibility"
+   ]
+  },
+  {
+   "rel": "ACSM专著/group_exercise_instructor/American College of Sports Medicine-ACSM_s Resources for the Group Exercise Instructor  -Lippincott Williams & Wilkins (2011).pdf",
+   "title": "American College of Sports Medicine-ACSM_s Resources for the Group Exercise Instructor  -Lippincott Williams & Wilkins (2011)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 274,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/guidelines8/ACSM Guidelines Exercise testing and prescription 8th.pdf",
+   "title": "ACSM Guidelines Exercise testing and prescription 8th",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 456,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm",
+    "prescription",
+    "test"
+   ]
+  },
+  {
+   "rel": "ACSM专著/health_fitness_specialist/acsms resources for the health fitness specialist.pdf",
+   "title": "acsms resources for the health fitness specialist",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 435,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/health_related_fitness_assessment_manual/ACSM's health-related fitness assessment manual.pdf",
+   "title": "ACSM's health-related fitness assessment manual",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 198,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm",
+    "assessment"
+   ]
+  },
+  {
+   "rel": "ACSM专著/older_adults/Exercise and Wellness for Older Adults Practical Programming Strategies, Second Edition (Kay A. Van Norman) (Z-Library).pdf",
+   "title": "Exercise and Wellness for Older Adults Practical Programming Strategies, Second Edition (Kay A. Van Norman)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 178,
+   "domain": "exercise",
+   "tags": [
+    "wellness",
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/physiology_sport_exercise/Physiology of Sport and Exercise, 7th Edition ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Physiology of Sport and Exercise, 7th Edition ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1379,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/skeletal_muscle/Skeletal Muscle from Molecules to Movement. A Textbook of Muscle Physiology for Sport, Exercise, Physiotherapy and Medicine (David Jones etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Skeletal Muscle from Molecules to Movement. A Textbook of Muscle Physiology for Sport, Exercise, Physiotherapy and Medicine (David Jones etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 196,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/strength/acsms foundation of strength training and conditioning.pdf",
+   "title": "acsms foundation of strength training and conditioning",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 514,
+   "domain": "exercise",
+   "tags": [
+    "training",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/testing_guidelines_vol1/Sport and Exercise Physiology Testing Guidelines Volume I - Sport Testing (Edward M. Winter) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Sport and Exercise Physiology Testing Guidelines Volume I",
+   "author": "Sport Testing (Edward M. Winter)",
+   "ext": ".pdf",
+   "pages": 385,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "test"
+   ]
+  },
+  {
+   "rel": "ACSM专著/testing_guidelines_vol2/Sport and Exercise Physiology Testing Guidelines Volume II - Exercise and Clinical Testing The British Association of Sport… ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Sport and Exercise Physiology Testing Guidelines Volume II - Exercise and Clinical Testing The British Association of Sport… ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 284,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "test",
+    "clinical"
+   ]
+  },
+  {
+   "rel": "ACSM专著/_backup_strength_20261221_122853/acsms foundation of strength training and conditioning.pdf",
+   "title": "acsms foundation of strength training and conditioning",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 514,
+   "domain": "exercise",
+   "tags": [
+    "training",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/ACSM Guidelines Exercise testing and prescription 8th.pdf",
+   "title": "ACSM Guidelines Exercise testing and prescription 8th",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 456,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm",
+    "prescription",
+    "test"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/ACSM's health-related fitness assessment manual.pdf",
+   "title": "ACSM's health-related fitness assessment manual",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 198,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm",
+    "assessment"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/ACSM's_Advanced_Exercise_Physiology.pdf",
+   "title": "ACSM's_Advanced_Exercise_Physiology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 737,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/ACSMs Exercise Management for Persons With Chronic Diseases and Disabilities (American College of Sports Medicine) (Z-Library).pdf",
+   "title": "ACSMs Exercise Management for Persons With Chronic Diseases and Disabilities (American College of Sports Medicine)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 418,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/acsms foundation of strength training and conditioning.pdf",
+   "title": "acsms foundation of strength training and conditioning",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 514,
+   "domain": "exercise",
+   "tags": [
+    "training",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/ACSMs HealthFitness Facility Standards and Guidelines (American College of Sports Medicine etc.) (Z-Library).pdf",
+   "title": "ACSMs HealthFitness Facility Standards and Guidelines (American College of Sports Medicine etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 234,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/acsms resources for the health fitness specialist.pdf",
+   "title": "acsms resources for the health fitness specialist",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 435,
+   "domain": "exercise",
+   "tags": [
+    "fitness",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/ACSMs.Exercise.is.MedicineTM.A.Clinicians.Guide.to.Exercise.Prescription.pdf",
+   "title": "ACSMs.Exercise.is.MedicineTM.A.Clinicians.Guide.to.Exercise.Prescription",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 274,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm",
+    "prescription"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/American College of Sports Medicine-ACSM_s Resources for the Group Exercise Instructor  -Lippincott Williams & Wilkins (2011).pdf",
+   "title": "American College of Sports Medicine-ACSM_s Resources for the Group Exercise Instructor  -Lippincott Williams & Wilkins (2011)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 274,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "acsm"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/Exercise and Wellness for Older Adults Practical Programming Strategies, Second Edition (Kay A. Van Norman) (Z-Library).pdf",
+   "title": "Exercise and Wellness for Older Adults Practical Programming Strategies, Second Edition (Kay A. Van Norman)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 178,
+   "domain": "exercise",
+   "tags": [
+    "wellness",
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/Exercise management for Person with Disease  Disability.pdf",
+   "title": "Exercise management for Person with Disease  Disability",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 97,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/Exercise Physiology. For Health and Sports Performance, 2nd Ed. (Nick Draper, Craig A. Williams etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Exercise Physiology. For Health and Sports Performance, 2nd Ed.",
+   "author": "Nick Draper, Craig A. Williams etc.",
+   "ext": ".pdf",
+   "pages": 623,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/Physiology of Sport and Exercise, 7th Edition ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Physiology of Sport and Exercise, 7th Edition ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1379,
+   "domain": "exercise",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/Sport and Exercise Physiology Testing Guidelines Volume I - Sport Testing (Edward M. Winter) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Sport and Exercise Physiology Testing Guidelines Volume I",
+   "author": "Sport Testing (Edward M. Winter)",
+   "ext": ".pdf",
+   "pages": 385,
+   "domain": "exercise",
+   "tags": [
+    "exercise",
+    "test"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/The Science and Physiology of Flexibility and Stretching Implications and Applications in Sport Performance and Health, 2nd… (David Behm) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Science and Physiology of Flexibility and Stretching Implications and Applications in Sport Performance and Health, 2nd… (David Behm)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 281,
+   "domain": "exercise",
+   "tags": [
+    "flexibility"
+   ]
+  },
+  {
+   "rel": "ACSM专著/示例书_新增情绪心理/[Barbara_Bushman,_American_College_of_Sports_Medic(z-lib.org).pdf",
+   "title": "[Barbara_Bushman,_American_College_of_Sports_Medic",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 449,
+   "domain": "exercise",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/(Ebook-Pdf) Vegetarian Nutrition.pdf",
+   "title": "(Ebook-Pdf) Vegetarian Nutrition",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 14,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/38107_FMxx_00i_xxvi.pdf",
+   "title": "38107_FMxx_00i_xxvi",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 26,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/ENZYMES-Enzyme-Nutrition-Therapy-Part-1-to-3.pdf",
+   "title": "ENZYMES-Enzyme-Nutrition-Therapy-Part-1-to-3",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 28,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/kshf_healthier_nutrition_standards_benefit_kids_methodological_supplement.pd.pdf",
+   "title": "kshf_healthier_nutrition_standards_benefit_kids_methodological_supplement.pd",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 45,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/Langkamp-HenkenPresentation3-19-13.pdf",
+   "title": "Langkamp-HenkenPresentation3-19-13",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 10,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/Life Cycle Nutrition 2011.pdf",
+   "title": "Life Cycle Nutrition 2011",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 367,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/main-47.pdf",
+   "title": "main-47",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 69,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/Nutrition Causal Framework.pdf",
+   "title": "Nutrition Causal Framework",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/Nutrition-and-Brain-Injury_.pdf",
+   "title": "Nutrition-and-Brain-Injury",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 22,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/s17-nutrition-through-the-life-cyc.pdf",
+   "title": "s17-nutrition-through-the-life-cyc",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 47,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/titles50447.pdf",
+   "title": "titles50447",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/Your-Brain-on-Food-Nutrition-for-the-Mind-By-Mary-Purdy-MS-RDN-2.pdf",
+   "title": "Your-Brain-on-Food-Nutrition-for-the-Mind-By-Mary-Purdy-MS-RDN-2",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 87,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/Motion Graphic Design Applied History and Aesthetics/CONFQJE2.pdf",
+   "title": "CONFQJE2",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 39,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/Motion Graphic Design Applied History and Aesthetics/hp_jun06_obesity.pdf",
+   "title": "hp_jun06_obesity",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 11,
+   "domain": "nutrition",
+   "tags": [
+    "obesity"
+   ]
+  },
+  {
+   "rel": "life cycle nutrition/Motion Graphic Design Applied History and Aesthetics/motion_syllabus.pdf",
+   "title": "motion_syllabus",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 5,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/Motion Graphic Design Applied History and Aesthetics/NARRATIVE_ANALYSIS.pdf",
+   "title": "NARRATIVE_ANALYSIS",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 18,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/Motion Graphic Design Applied History and Aesthetics/personal-confidence-and-motivation.pdf",
+   "title": "personal-confidence-and-motivation",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 58,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "life cycle nutrition/Motion Graphic Design Applied History and Aesthetics/the-handbook-of-narrative-analysis.pdf",
+   "title": "the-handbook-of-narrative-analysis",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 467,
+   "domain": "nutrition",
+   "tags": []
+  },
+  {
+   "rel": "personality/(Psychology) (English E-Book) Personality, Lifestyle, and Death (pdf).pdf",
+   "title": "(Psychology) (English E-Book) Personality, Lifestyle, and Death (pdf)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": [
+    "lifestyle",
+    "eat",
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/10.12 Objective Personality Assessment.pdf",
+   "title": "10.12 Objective Personality Assessment",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 36,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "assessment"
+   ]
+  },
+  {
+   "rel": "personality/3.07 Personality Assessment.pdf",
+   "title": "3.07 Personality Assessment",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "assessment"
+   ]
+  },
+  {
+   "rel": "personality/4.12 Principles of Personality Assessment.pdf",
+   "title": "4.12 Principles of Personality Assessment",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 22,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "assessment"
+   ]
+  },
+  {
+   "rel": "personality/4.14 Objective Personality Assessment with Adults.pdf",
+   "title": "4.14 Objective Personality Assessment with Adults",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 27,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "assessment"
+   ]
+  },
+  {
+   "rel": "personality/7.12 Personality Disorders.pdf",
+   "title": "7.12 Personality Disorders",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/Beck & Freeman - Cognitive therapy of personality disorders (2004).pdf",
+   "title": "Beck & Freeman",
+   "author": "Cognitive therapy of personality disorders (2004)",
+   "ext": ".pdf",
+   "pages": 433,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder",
+    "cognitive"
+   ]
+  },
+  {
+   "rel": "personality/Buss, David - Evolutionary Personality Psychology 1991.pdf",
+   "title": "Buss, David",
+   "author": "Evolutionary Personality Psychology 1991",
+   "ext": ".pdf",
+   "pages": 35,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Color and Personality.pdf",
+   "title": "Color and Personality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 16,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Comprehensive Handbook Of Personality And Psychopathology Vol 3 (Wiley,2006)(T)(512S).pdf",
+   "title": "Comprehensive Handbook Of Personality And Psychopathology Vol 3",
+   "author": "Wiley,2006",
+   "ext": ".pdf",
+   "pages": 512,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Comprehensive Handbook of Personality and Psychopathology. Vol. 1.pdf",
+   "title": "Comprehensive Handbook of Personality and Psychopathology. Vol. 1",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 493,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Comprehensive Handbook of Personality and Psychopathology. Vol. 2.pdf.pdf",
+   "title": "Comprehensive Handbook of Personality and Psychopathology. Vol. 2.pdf",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 561,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Cross-Sectional Studies of Personality in a National Sampl.pdf",
+   "title": "Cross-Sectional Studies of Personality in a National Sampl",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 6,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/DO PERSONALITY TRAITS PREDICT WORK VALUES OF CHINESE COLLEGE STUDENTS.pdf",
+   "title": "DO PERSONALITY TRAITS PREDICT WORK VALUES OF CHINESE COLLEGE STUDENTS",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 14,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Does Birth Order Affect Personality.pdf",
+   "title": "Does Birth Order Affect Personality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1,
+   "domain": "psychometrics",
+   "tags": [
+    "affect",
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Eyscnck Personality Questionnaire and Jungian.pdf",
+   "title": "Eyscnck Personality Questionnaire and Jungian",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 2,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/From Personality To Individuality.pdf",
+   "title": "From Personality To Individuality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 547,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Handbook of Research Methods in Personality Psychology.pdf",
+   "title": "Handbook of Research Methods in Personality Psychology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 737,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "research method"
+   ]
+  },
+  {
+   "rel": "personality/Handbook.of.Personality.Disorders.Theory.and.Practice.eBook-EEn.pdf",
+   "title": "Handbook.of.Personality.Disorders.Theory.and.Practice.eBook-EEn",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 592,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Hersen_ 06 Comprehensive Handbook of Personality and Psychopathology Wiley 1.pdf",
+   "title": "Hersen_ 06 Comprehensive Handbook of Personality and Psychopathology Wiley 1",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 497,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Ian Hacking - Multiple Personality Disorders And Its Hosts.pdf",
+   "title": "Ian Hacking",
+   "author": "Multiple Personality Disorders And Its Hosts",
+   "ext": ".pdf",
+   "pages": 30,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/IQ and Psychometric Tests-Assess Your Personality Aptitude and Intelligence 2nd ed_0749451068.pdf",
+   "title": "IQ and Psychometric Tests-Assess Your Personality Aptitude and Intelligence 2nd ed_0749451068",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 240,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "psychometric",
+    "test"
+   ]
+  },
+  {
+   "rel": "personality/Jess Feist, Gregory J. Feist - Theories of Personality (6ed, 2006).pdf",
+   "title": "Jess Feist, Gregory J. Feist",
+   "author": "Theories of Personality (6ed, 2006)",
+   "ext": ".pdf",
+   "pages": 632,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/JSTOR James, William - The Psychology of Belief.pdf",
+   "title": "JSTOR James, William",
+   "author": "The Psychology of Belief",
+   "ext": ".pdf",
+   "pages": 33,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Kernberg & Clarkin - Handbook of dynamic psychotherapy for higher level personality pathology (2007).pdf",
+   "title": "Kernberg & Clarkin - Handbook of dynamic psychotherapy for higher level personality pathology (2007)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 285,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Livesly - Handbook Of Personality Disorders Theory, Research, And Treatment (2001) 641P.pdf",
+   "title": "Livesly - Handbook Of Personality Disorders Theory, Research, And Treatment (2001) 641P",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 641,
+   "domain": "psychometrics",
+   "tags": [
+    "eat",
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/Magazine - Psychology - The Big Five Personality Dimensions and Job Performance - Barrick, Mount - 1991.pdf",
+   "title": "Magazine - Psychology - The Big Five Personality Dimensions and Job Performance - Barrick, Mount - 1991",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 26,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Magazine - Psychology - Understand Personality Styles - 2003.pdf",
+   "title": "Magazine",
+   "author": "Psychology - Understand Personality Styles - 2003",
+   "ext": ".pdf",
+   "pages": 4,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Major Theories of Personality Disorder - M. F. Lenzenweger, J. F. Clarkin (Eds) (Guilford Press, 2005).pdf",
+   "title": "Major Theories of Personality Disorder - M. F. Lenzenweger, J. F. Clarkin (Eds) (Guilford Press, 2005)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 481,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/Malcolm Gladwell - Personality.pdf",
+   "title": "Malcolm Gladwell",
+   "author": "Personality",
+   "ext": ".pdf",
+   "pages": 7,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Mapping.psychology.evolutionary.learning.personality.1-5.pdf",
+   "title": "Mapping.psychology.evolutionary.learning.personality.1-5",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 244,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/MBTI Jung Personality Type - Midlife crisis 29p.pdf",
+   "title": "MBTI Jung Personality Type",
+   "author": "Midlife crisis 29p",
+   "ext": ".pdf",
+   "pages": 29,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "mbti"
+   ]
+  },
+  {
+   "rel": "personality/Mind wide open. Your brain and the neurosciences of everyday life [Psychology] (Steven Johnson, 2004).pdf",
+   "title": "Mind wide open. Your brain and the neurosciences of everyday life [Psychology]",
+   "author": "Steven Johnson, 2004",
+   "ext": ".pdf",
+   "pages": 288,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/More Psychometric Testing 1000 new ways to assess your personality, creativity, intelligence and lateral thinking (2003).pdf",
+   "title": "More Psychometric Testing 1000 new ways to assess your personality, creativity, intelligence and lateral thinking (2003)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 282,
+   "domain": "psychometrics",
+   "tags": [
+    "eat",
+    "personality",
+    "psychometric",
+    "test"
+   ]
+  },
+  {
+   "rel": "personality/NMDA neurotransmission as a critical mediator of borderline personality disorder.pdf",
+   "title": "NMDA neurotransmission as a critical mediator of borderline personality disorder",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 13,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/PERSONALITY AND ACADEMIC PRODUCTIVITY IN THE UNIVERSITY STUDENTS.pdf",
+   "title": "PERSONALITY AND ACADEMIC PRODUCTIVITY IN THE UNIVERSITY STUDENTS",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 8,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/PERSONALITY AND COMMUNICATION.pdf",
+   "title": "PERSONALITY AND COMMUNICATION",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 9,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Personality Differences Between Intrinsically Religious and Nonreligious Students.pdf",
+   "title": "Personality Differences Between Intrinsically Religious and Nonreligious Students",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 8,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Personality Disorders in Modern Life.pdf",
+   "title": "Personality Disorders in Modern Life",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 626,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/personality disorders.pdf",
+   "title": "personality disorders",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 4,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/personality not intelligence.pdf",
+   "title": "personality not intelligence",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 10,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Personality predicts activity in reward and.pdf",
+   "title": "Personality predicts activity in reward and",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 6,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/personality predicts brain respond.pdf",
+   "title": "personality predicts brain respond",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 6,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Personality psychology - Temperament - A Psychological Perspective - J Strelau (Kluwer, 2002) Ww.pdf",
+   "title": "Personality psychology - Temperament - A Psychological Perspective - J Strelau (Kluwer, 2002) Ww",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 484,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Personality.Disorders.in.Modern.Life.Second.Edition.eBook-EEn.pdf",
+   "title": "Personality.Disorders.in.Modern.Life.Second.Edition.eBook-EEn",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 627,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Predicting Anxiety and Depression From Personality.pdf",
+   "title": "Predicting Anxiety and Depression From Personality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 5,
+   "domain": "psychometrics",
+   "tags": [
+    "anxiety",
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Professional Skepticism Of Multiple Personality Disorder.pdf",
+   "title": "Professional Skepticism Of Multiple Personality Disorder",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 111,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/Psychology - Iq And Personality Tests - (Philip Carter) Kogan Page 2007心理學- Iq和人格測驗- （菲利浦卡特）高根頁2007.pdf",
+   "title": "Psychology - Iq And Personality Tests - (Philip Carter) Kogan Page 2007心理學- Iq和人格測驗- （菲利浦卡特）高根頁2007",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 216,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "test",
+    "人格"
+   ]
+  },
+  {
+   "rel": "personality/Psychology - Theories of Personality - Understanding Persons, 4th Edition - (Susan C. Cloninger) Pearson Prentice Hall 2004.pdf",
+   "title": "Psychology - Theories of Personality - Understanding Persons, 4th Edition - (Susan C. Cloninger) Pearson Prentice Hall 2004",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 570,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Psychology Social Phobia And Personality Disorders.pdf",
+   "title": "Psychology Social Phobia And Personality Disorders",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 171,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder",
+    "social"
+   ]
+  },
+  {
+   "rel": "personality/Reinterpreting the MBTI from the Five Factor model of Personality.pdf",
+   "title": "Reinterpreting the MBTI from the Five Factor model of Personality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 25,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "mbti"
+   ]
+  },
+  {
+   "rel": "personality/relationship between personality type and achievement.pdf",
+   "title": "relationship between personality type and achievement",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 3,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Responsibility In Cases Of Multiple Personality Disorder (2000).pdf",
+   "title": "Responsibility In Cases Of Multiple Personality Disorder (2000)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/Sapir, Edward - Selected Writings in Language, Culture & Personality.pdf",
+   "title": "Sapir, Edward",
+   "author": "Selected Writings in Language, Culture & Personality",
+   "ext": ".pdf",
+   "pages": 623,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Severe Personality Disorders (2007).pdf",
+   "title": "Severe Personality Disorders (2007)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 262,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/The Development of a Big Five Adolescent Personality Inventory.pdf",
+   "title": "The Development of a Big Five Adolescent Personality Inventory",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/The prevalence of MBTI personality types and motivational fa.pdf",
+   "title": "The prevalence of MBTI personality types and motivational fa",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 56,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "mbti"
+   ]
+  },
+  {
+   "rel": "personality/the relation of personality characteristics.pdf",
+   "title": "the relation of personality characteristics",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 8,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Time Line Therapy and the Basis of Personality.pdf",
+   "title": "Time Line Therapy and the Basis of Personality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 276,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Work stress and personality.pdf",
+   "title": "Work stress and personality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 5,
+   "domain": "psychometrics",
+   "tags": [
+    "stress",
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/WPA.Series.Evidence.&.Experience.in.Psychiatry.Vol.8.-.人格障碍.Personality.Disorders.-.Wiley.(2005).pdf",
+   "title": "WPA.Series.Evidence.&.Experience.in.Psychiatry.Vol.8.-.人格障碍.Personality.Disorders.-.Wiley.(2005)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 531,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "人格"
+   ]
+  },
+  {
+   "rel": "personality/Wranik 2005 Personality Under Stress.Who Gets Angry & Why.Individual Differences In Cognitive Appraisal & Emotion.pdf",
+   "title": "Wranik 2005 Personality Under Stress.Who Gets Angry & Why.Individual Differences In Cognitive Appraisal & Emotion",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 297,
+   "domain": "psychometrics",
+   "tags": [
+    "emotion",
+    "stress",
+    "personality",
+    "cognitive"
+   ]
+  },
+  {
+   "rel": "personality/[ebook - eng] - Personality.Disorders.in.Modern.Life.Second.Edition.eBook-EEn.pdf",
+   "title": "[ebook - eng] - Personality.Disorders.in.Modern.Life.Second.Edition.eBook-EEn",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 627,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/[原版英文书pdf].CG.Jung.Volume.17.The.Development.of.Personality.pdf",
+   "title": "[原版英文书pdf].CG.Jung.Volume.17.The.Development.of.Personality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 4,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-001INTRODUCTION.pdf",
+   "title": "200503600-001INTRODUCTION",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 8,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-002AN INTEGRATION OF THE.pdf",
+   "title": "200503600-002AN INTEGRATION OF THE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 37,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-003THE PARANOID PROTOTYPE.pdf",
+   "title": "200503600-003THE PARANOID PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-004THE SCHIZOID PROTOTYPE.pdf",
+   "title": "200503600-004THE SCHIZOID PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 15,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-005THE SCHIZOTYPAL PROTOTYPE.pdf",
+   "title": "200503600-005THE SCHIZOTYPAL PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 11,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-006THE ANTISOCIAL PROTOTYPE.pdf",
+   "title": "200503600-006THE ANTISOCIAL PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 20,
+   "domain": "psychometrics",
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-007THE BORDERLINE PROTOTYPE.pdf",
+   "title": "200503600-007THE BORDERLINE PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 25,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-008THE HISTRIONIC PROTOTYPE.pdf",
+   "title": "200503600-008THE HISTRIONIC PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 20,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-009THE NARCISSISTIC PROTOTYPE.pdf",
+   "title": "200503600-009THE NARCISSISTIC PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-010THE AVOIDANT PROTOTYPE.pdf",
+   "title": "200503600-010THE AVOIDANT PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-011THE DEPENDENT PROTOTYPE.pdf",
+   "title": "200503600-011THE DEPENDENT PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 20,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-012THE COMPULSIVE PROTOTYPE.pdf",
+   "title": "200503600-012THE COMPULSIVE PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-013THE DEPRESSIVE PROTOTYPE.pdf",
+   "title": "200503600-013THE DEPRESSIVE PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 16,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-014THE NEGATIVISTIC PROTOTYPE.pdf",
+   "title": "200503600-014THE NEGATIVISTIC PROTOTYPE",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 16,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/Personality-guided cognitive-behavioral therapy/200503600-015THE SADISTIC AND.pdf",
+   "title": "200503600-015THE SADISTIC AND",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 20,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/新增/Aptitude, Personality and Motivation Tests Analyse Your Talents and Personality and Plan Your Career (Testing Series) (Jim Barrett) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Aptitude, Personality and Motivation Tests Analyse Your Talents and Personality and Plan Your Career (Testing Series) (Jim Barrett)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 257,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "test"
+   ]
+  },
+  {
+   "rel": "personality/新增/Attractive Personality Learn The Structures, Exercises And Skills That’ll Create An Irresistibly Attractive Personality (Hutton George) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Attractive Personality Learn The Structures, Exercises And Skills That’ll Create An Irresistibly Attractive Personality (Hutton George)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 37,
+   "domain": "psychometrics",
+   "tags": [
+    "exercise",
+    "eat",
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Building Blocks of Personality Type A Guide to Using the Eight-Process Model of Personality Type (Leona Haas, Mark Hunziker) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Building Blocks of Personality Type A Guide to Using the Eight-Process Model of Personality Type",
+   "author": "Leona Haas, Mark Hunziker",
+   "ext": ".pdf",
+   "pages": 129,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Handbook of Child Psychology. Social, Emotional, and Personality Development (William Damon, Richard M. Lerner etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Handbook of Child Psychology. Social, Emotional, and Personality Development",
+   "author": "William Damon, Richard M. Lerner etc.",
+   "ext": ".pdf",
+   "pages": 1154,
+   "domain": "psychometrics",
+   "tags": [
+    "emotion",
+    "emotional",
+    "personality",
+    "social"
+   ]
+  },
+  {
+   "rel": "personality/新增/Handbook of Personality, Third Edition Theory and Research (Oliver P. John PhD, Richard W. Robins PhD etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Handbook of Personality, Third Edition Theory and Research",
+   "author": "Oliver P. John PhD, Richard W. Robins PhD etc.",
+   "ext": ".pdf",
+   "pages": 880,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Mapping Psychology (Dorothy Miell, Ann Phoenix, Kerry Thomas) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Mapping Psychology",
+   "author": "Dorothy Miell, Ann Phoenix, Kerry Thomas",
+   "ext": ".pdf",
+   "pages": 244,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/新增/Me, Myself, and Us The Science of Personality and the Art of Well-Being (Brian R Little) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Me, Myself, and Us The Science of Personality and the Art of Well-Being (Brian R Little)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 24,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Napoleon Hills Keys to Success The 17 Principles of Personal Achievement (Napoleon Hill) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Napoleon Hills Keys to Success The 17 Principles of Personal Achievement (Napoleon Hill)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 258,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/新增/Personal Development All-In-One for Dummies (Rhena Branch, Mike Bryant, Kate Burton etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personal Development All-In-One for Dummies",
+   "author": "Rhena Branch, Mike Bryant, Kate Burton etc.",
+   "ext": ".pdf",
+   "pages": 572,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/新增/Personal Development for Smart People The Conscious Pursuit of Personal Growth (Steve Pavlina) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personal Development for Smart People The Conscious Pursuit of Personal Growth (Steve Pavlina)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 257,
+   "domain": "psychometrics",
+   "tags": []
+  },
+  {
+   "rel": "personality/新增/Personality (OHagan, Andrew) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Personality",
+   "author": "OHagan, Andrew",
+   "ext": ".epub",
+   "pages": 58,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality and its Transformations (Jordan B Peterson) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personality and its Transformations (Jordan B Peterson)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 358,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality and Personal Growth, 7e (Robert Frager, James Fadiman) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personality and Personal Growth, 7e",
+   "author": "Robert Frager, James Fadiman",
+   "ext": ".pdf",
+   "pages": 481,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality Disorders and the Five-Factor Model of Personality (Thomas A. Widiger, Paul T. Costa etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personality Disorders and the Five-Factor Model of Personality",
+   "author": "Thomas A. Widiger, Paul T. Costa etc.",
+   "ext": ".pdf",
+   "pages": 459,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "personality disorder"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality Insights for Selling Make an Emotional Connection With Prospects Before You Ever Meet or Speak (Robert I Potschka [Potschka, Robert I]) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Personality Insights for Selling Make an Emotional Connection With Prospects Before You Ever Meet or Speak",
+   "author": "Robert I Potschka [Potschka, Robert I]",
+   "ext": ".epub",
+   "pages": 57,
+   "domain": "psychometrics",
+   "tags": [
+    "emotion",
+    "emotional",
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality Isnt Permanent (Benjamin Hardy) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personality Isnt Permanent (Benjamin Hardy)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 215,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality Temperament Test (Tim LaHaye) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personality Temperament Test (Tim LaHaye)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 7,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "test"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality theories  an introduction (Barbara Engler) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personality theories  an introduction (Barbara Engler)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 530,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality Theories Critical Perspectives (Albert Ellis, Mike Abrams etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Personality Theories Critical Perspectives",
+   "author": "Albert Ellis, Mike Abrams etc.",
+   "ext": ".pdf",
+   "pages": 720,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality types - Jungs model of typology (Studies in Jungian Psychology By Jungian Analysts) (Daryl Sharp) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Personality types - Jungs model of typology (Studies in Jungian Psychology By Jungian Analysts) (Daryl Sharp)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 1,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality Types Using the Enneagram for Self-discovery (Don Richard Riso, Russ Hudson) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Personality Types Using the Enneagram for Self-discovery",
+   "author": "Don Richard Riso, Russ Hudson",
+   "ext": ".epub",
+   "pages": 1,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Personality what makes you the way you are (Nettle Daniel) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Personality what makes you the way you are (Nettle Daniel)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 28,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/The 16 Personality Types Profiles, Theory,  Type Development (A.J. Drenth) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The 16 Personality Types Profiles, Theory,  Type Development (A.J. Drenth)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 23,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/The Cambridge handbook of personality psychology, 2nd ed. (Philip J. Corr, Gerald Matthews, (eds.)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Cambridge handbook of personality psychology, 2nd ed. (Philip J. Corr, Gerald Matthews, (eds.))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 570,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/The Dark Side of Personality Science and Practice in Social, Personality, and Clinical Psychology (Virgil Zeigler-Hill, David K. Marcus (eds.)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Dark Side of Personality Science and Practice in Social, Personality, and Clinical Psychology (Virgil Zeigler-Hill, David K. Marcus (eds.))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 384,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "clinical",
+    "social"
+   ]
+  },
+  {
+   "rel": "personality/新增/The Development of Personality (Liz Greene, Howard Sasportas) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Development of Personality",
+   "author": "Liz Greene, Howard Sasportas",
+   "ext": ".epub",
+   "pages": 15,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "green"
+   ]
+  },
+  {
+   "rel": "personality/新增/The Lunation Cycle, A Key to the Understanding of Personality (Dane Rudhyar) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Lunation Cycle, A Key to the Understanding of Personality (Dane Rudhyar)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 212,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/The Person An Introduction to the Science of Personality Psychology (Dan P. McAdams) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Person An Introduction to the Science of Personality Psychology (Dan P. McAdams)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 616,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/The Psychology of Personal Constructs, Vol. 1. Theory and Personality (George Alexander Kelly) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Psychology of Personal Constructs, Vol. 1. Theory and Personality (George Alexander Kelly)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 423,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/The SAGE Handbook of Personality Theory  Assessment, Vol 2 Personality Measurement  Testing (Gregory J. Boyle, Gerald Matthews etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The SAGE Handbook of Personality Theory  Assessment, Vol 2 Personality Measurement  Testing",
+   "author": "Gregory J. Boyle, Gerald Matthews etc.",
+   "ext": ".pdf",
+   "pages": 741,
+   "domain": "psychometrics",
+   "tags": [
+    "personality",
+    "assessment",
+    "test"
+   ]
+  },
+  {
+   "rel": "personality/新增/Theories of Personality (Richard M. Ryckman) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Theories of Personality (Richard M. Ryckman)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 734,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Theories of Personality Understanding Persons, 4th Edition (Susan C. Cloninger) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Theories of Personality Understanding Persons, 4th Edition (Susan C. Cloninger)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 570,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "personality/新增/Understanding Human Nature The Psychology of Personality (Alfred Adler) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Understanding Human Nature The Psychology of Personality (Alfred Adler)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 30,
+   "domain": "psychometrics",
+   "tags": [
+    "personality"
+   ]
+  },
+  {
+   "rel": "健康心理学/Health Psychology (The Basi_ (Z-Library).pdf",
+   "title": "Health Psychology (The Basi",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 267,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/Health Psychology A Textboo_ (Z-Library).pdf",
+   "title": "Health Psychology A Textboo",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 601,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/Health Psychology An Introd_ (Z-Library).pdf",
+   "title": "Health Psychology An Introd",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 594,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/Health Psychology Theory, R_ (Z-Library).epub",
+   "title": "Health Psychology Theory, R",
+   "author": "",
+   "ext": ".epub",
+   "pages": 45,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/Introduction to Health Psyc_ (Z-Library).pdf",
+   "title": "Introduction to Health Psyc",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 721,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/The Wiley Encyclopediaof He_ (Z-Library).pdf",
+   "title": "The Wiley Encyclopediaof He",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 2163,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/The Psychology of Quality o_ (Z-Library)/The Psychology of Quality o_ (Z-Library).pdf",
+   "title": "The Psychology of Quality o",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 804,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/The Psychology of Quality o_ (Z-Library)/The_Psychology_of_Quality_of_Life_Bilingual01.pdf",
+   "title": "The_Psychology_of_Quality_of_Life_Bilingual01",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 472,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/The Psychology of Quality o_ (Z-Library)/The_Psychology_of_Quality_of_Life_Bilingual_v2.pdf",
+   "title": "The_Psychology_of_Quality_of_Life_Bilingual_v2",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 472,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/健康心理学/Health Psychology (Shelley_ (Z-Library).pdf",
+   "title": "Health Psychology (Shelley",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 495,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/健康心理学/目录.pdf",
+   "title": "目录",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 15,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康心理学/健康心理学百科/01Biological Bases of Health Behavior.pdf",
+   "title": "01Biological Bases of Health Behavior",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 460,
+   "domain": "psychology_core",
+   "tags": [
+    "health behavior"
+   ]
+  },
+  {
+   "rel": "健康心理学/健康心理学百科/02The Social Bases of Health Behavior.pdf",
+   "title": "02The Social Bases of Health Behavior",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 858,
+   "domain": "psychology_core",
+   "tags": [
+    "health behavior",
+    "social"
+   ]
+  },
+  {
+   "rel": "健康心理学/健康心理学百科/03clinical health psychology.pdf",
+   "title": "03clinical health psychology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 842,
+   "domain": "psychology_core",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "rel": "健康行为/From Health Behaviours to Health Practices Critical Perspectives (Simon Cohn) (z-lib.org).pdf",
+   "title": "From Health Behaviours to Health Practices Critical Perspectives (Simon Cohn)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 169,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康行为/Health and Behavior The Interplay of Biological, Behavioral, and Societal Influences ( etc.) (z-lib.org).pdf",
+   "title": "Health and Behavior The Interplay of Biological, Behavioral, and Societal Influences ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 396,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "健康行为/Health Behavior and Health Education Theory, Research, and Practice (Karen Glanz, Barbara K. Rimer, K. Viswanath) (z-lib.org).pdf",
+   "title": "Health Behavior and Health Education Theory, Research, and Practice",
+   "author": "Karen Glanz, Barbara K. Rimer, K. Viswanath",
+   "ext": ".pdf",
+   "pages": 590,
+   "domain": "psychology_core",
+   "tags": [
+    "health behavior"
+   ]
+  },
+  {
+   "rel": "健康行为/Health Behavior Change Theories, Methods and Interventions (Andrew Prestwich, Jared Kenworthy, Mark Conner) (z-lib.org).pdf",
+   "title": "Health Behavior Change Theories, Methods and Interventions",
+   "author": "Andrew Prestwich, Jared Kenworthy, Mark Conner",
+   "ext": ".pdf",
+   "pages": 284,
+   "domain": "psychology_core",
+   "tags": [
+    "health behavior"
+   ]
+  },
+  {
+   "rel": "健康行为/Introduction to Health Behavior Theory (Joanna Aboyoun Hayden) (z-lib.org).pdf",
+   "title": "Introduction to Health Behavior Theory (Joanna Aboyoun Hayden)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 747,
+   "domain": "psychology_core",
+   "tags": [
+    "health behavior"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/促进城镇健康发展的规划研究 (李铁，邱爱军等著, 李铁, author) (Z-Library).pdf",
+   "title": "促进城镇健康发展的规划研究 (李铁，邱爱军等著, 李铁, author)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 307,
+   "domain": "urban_public_health",
+   "tags": [
+    "规划"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/健康城市 (高峰，王俊华著；苏州大学中国农村城镇化研究中心编, 高峰, 王俊华著 etc.) (Z-Library).pdf",
+   "title": "健康城市 (高峰，王俊华著；苏州大学中国农村城镇化研究中心编, 高峰, 王俊华著 etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 351,
+   "domain": "urban_public_health",
+   "tags": [
+    "城市",
+    "健康城市"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/城乡规划与公共健康 (焦扬责任编辑；田莉，欧阳伟，苏世亮, 田莉, 欧阳伟, 苏世亮等著, 田莉, 欧阳伟, 苏世亮 etc.) (Z-Library).pdf",
+   "title": "城乡规划与公共健康 (焦扬责任编辑；田莉，欧阳伟，苏世亮, 田莉, 欧阳伟, 苏世亮等著, 田莉, 欧阳伟, 苏世亮 etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 282,
+   "domain": "urban_public_health",
+   "tags": [
+    "公共健康",
+    "规划"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/城市的界限：创新是如何被扼杀的？【上海译文出品！七座城_ (Z-Library).pdf",
+   "title": "城市的界限：创新是如何被扼杀的？【上海译文出品！七座城",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 282,
+   "domain": "urban_public_health",
+   "tags": [
+    "城市"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/城市规划原理 第4版【国家级规划教材】 (吴志强, 李德华) (Z-Library).pdf",
+   "title": "城市规划原理 第4版【国家级规划教材】 (吴志强, 李德华)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 731,
+   "domain": "urban_public_health",
+   "tags": [
+    "城市",
+    "规划"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/智能、绿色、健康：上海“十四五”规划的三大发展主题及相关产业研究 (乔军华) (Z-Library).epub",
+   "title": "智能、绿色、健康：上海“十四五”规划的三大发展主题及相关产业研究 (乔军华)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 14,
+   "domain": "urban_public_health",
+   "tags": [
+    "规划"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/服务健康和福祉的城市景观设计 (Pdg2Pic, （英）盖尔·苏特-布朗著；蔡永茂，赵广亮，陈峻崎，魏巍等译) (Z-Library).pdf",
+   "title": "服务健康和福祉的城市景观设计",
+   "author": "Pdg2Pic, （英）盖尔·苏特-布朗著；蔡永茂，赵广亮，陈峻崎，魏巍等译",
+   "ext": ".pdf",
+   "pages": 328,
+   "domain": "urban_public_health",
+   "tags": [
+    "城市"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/规划让城市更健康 健康城市国际研讨会论文选 (陈启宁主编) (Z-Library).pdf",
+   "title": "规划让城市更健康 健康城市国际研讨会论文选 (陈启宁主编)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 298,
+   "domain": "urban_public_health",
+   "tags": [
+    "城市",
+    "规划",
+    "健康城市"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/hai yan/Air temperature differences and view factor influences between sidewalks.pdf",
+   "title": "Air temperature differences and view factor influences between sidewalks",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 15,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/hai yan/Assessing the impact of urban form on river-cooling dynamic.pdf",
+   "title": "Assessing the impact of urban form on river-cooling dynamic",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 17,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/hai yan/Assessing the spatial-temporal impacts of underlying surfaces on 3D.pdf",
+   "title": "Assessing the spatial-temporal impacts of underlying surfaces on 3D",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 14,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/hai yan/Do children face greater outdoor heat risks.pdf",
+   "title": "Do children face greater outdoor heat risks",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 19,
+   "domain": "urban_public_health",
+   "tags": [
+    "eat",
+    "heat"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/hai yan/Dynamic changes of urban street thermal environment from the pedestrian.pdf",
+   "title": "Dynamic changes of urban street thermal environment from the pedestrian",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 19,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/hai yan/Influence of a large urban park on the local urban thermal environment.pdf",
+   "title": "Influence of a large urban park on the local urban thermal environment",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 10,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/hai yan/mpacts of street tree canopy coverage on pedestrians’ dynamic thermal.pdf",
+   "title": "mpacts of street tree canopy coverage on pedestrians’ dynamic thermal",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 15,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/hai yan/Research on the value assessment methods for natural resource damage on.pdf",
+   "title": "Research on the value assessment methods for natural resource damage on",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 8,
+   "domain": "urban_public_health",
+   "tags": [
+    "assessment"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Building American Public Health Urban Planning, Architecture, and the Quest for Better Health in the United States (Russell Lopez (auth.)) (Z-Library).pdf",
+   "title": "Building American Public Health Urban Planning, Architecture, and the Quest for Better Health in the United States (Russell Lopez (auth.))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 267,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "public health",
+    "planning"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Creating Great Places Evidence-Based Urban Design for Health and Wellbeing (Debra Flanders Cushing Evonne Miller) (Z-Library).pdf",
+   "title": "Creating Great Places Evidence-Based Urban Design for Health and Wellbeing (Debra Flanders Cushing Evonne Miller)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 213,
+   "domain": "urban_public_health",
+   "tags": [
+    "eat",
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Handbook of Global Urban Health (Igor Vojnovic, Amber Pearson, Gershim Asiki etc.) (Z-Library).pdf",
+   "title": "Handbook of Global Urban Health",
+   "author": "Igor Vojnovic, Amber Pearson, Gershim Asiki etc.",
+   "ext": ".pdf",
+   "pages": 841,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Small-scale Urban Greening Creating Places of Health, Creativity, and Ecological Sustainability (Angela Loder) (Z-Library).pdf",
+   "title": "Small-scale Urban Greening Creating Places of Health, Creativity, and Ecological Sustainability (Angela Loder)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 271,
+   "domain": "urban_public_health",
+   "tags": [
+    "eat",
+    "scale",
+    "urban",
+    "green"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Smart City and High-Tech Urban Interventions Targeting Human Health An Equity-Focused Systematic Review (Adrian Buttazzoni, Marta Veenhof, Leia Minaker) (Z-Library).pdf",
+   "title": "Smart City and High-Tech Urban Interventions Targeting Human Health An Equity-Focused Systematic Review",
+   "author": "Adrian Buttazzoni, Marta Veenhof, Leia Minaker",
+   "ext": ".pdf",
+   "pages": 23,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "city",
+    "equity"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Smart Methods for Environmental Externalities Urban Planning, Environmental Health and Hygiene in the Netherlands (Gert de Roo, Jelger Visser, Christian Zuidema) (Z-Library).pdf",
+   "title": "Smart Methods for Environmental Externalities Urban Planning, Environmental Health and Hygiene in the Netherlands",
+   "author": "Gert de Roo, Jelger Visser, Christian Zuidema",
+   "ext": ".pdf",
+   "pages": 0,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "planning"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Urban Health and Society. (Nicholas Freudenberg, Susan Klitzman etc.) (Z-Library).pdf",
+   "title": "Urban Health and Society.",
+   "author": "Nicholas Freudenberg, Susan Klitzman etc.",
+   "ext": ".pdf",
+   "pages": 354,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Urban Health Issues Exploring the Impacts of Big-City Living (Richard V Crume) (Z-Library).pdf",
+   "title": "Urban Health Issues Exploring the Impacts of Big-City Living (Richard V Crume)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 321,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "city"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Urban Public Health A Research Toolkit for Practice and Impact (Gina S. Lovasi, Ana V. Diez Roux etc.) (Z-Library).pdf",
+   "title": "Urban Public Health A Research Toolkit for Practice and Impact",
+   "author": "Gina S. Lovasi, Ana V. Diez Roux etc.",
+   "ext": ".pdf",
+   "pages": 385,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "public health"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/制作电子书/Urbanization, Housing Quality and Health Towards a Redirection for Housing Provision in Nigeria (Dr. Oluwafemi K. Akande) (Z-Library).pdf",
+   "title": "Urbanization, Housing Quality and Health Towards a Redirection for Housing Provision in Nigeria (Dr. Oluwafemi K. Akande)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 12,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "housing"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/How AI Impacts Urban Living and Public Health 17th International Conference, ICOST 2019, New York City, NY, USA, October... (José Pagán, Mounir Mokhtari, Hamdi Aloulou etc.) (Z-Library).pdf",
+   "title": "How AI Impacts Urban Living and Public Health 17th International Conference, ICOST 2019, New York City, NY, USA, October...",
+   "author": "José Pagán, Mounir Mokhtari, Hamdi Aloulou etc.",
+   "ext": ".pdf",
+   "pages": 228,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "city",
+    "public health"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Restorative Cities urban design for mental health and wellbeing (Jenny Roe, Layla McCay) (Z-Library).pdf",
+   "title": "Restorative Cities urban design for mental health and wellbeing",
+   "author": "Jenny Roe, Layla McCay",
+   "ext": ".pdf",
+   "pages": 273,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Restorative Commons Creating Health and Well-being through Urban Landscape (Lindsay Campbell, Anne Wiesen) (Z-Library).pdf",
+   "title": "Restorative Commons Creating Health and Well-being through Urban Landscape",
+   "author": "Lindsay Campbell, Anne Wiesen",
+   "ext": ".pdf",
+   "pages": 291,
+   "domain": "urban_public_health",
+   "tags": [
+    "eat",
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Small-scale Urban Greening Creating Places of Health, Creativity, and Ecological Sustainability (Angela Loder) (Z-Library).pdf",
+   "title": "Small-scale Urban Greening Creating Places of Health, Creativity, and Ecological Sustainability (Angela Loder)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 271,
+   "domain": "urban_public_health",
+   "tags": [
+    "eat",
+    "scale",
+    "urban",
+    "green"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Smart Methods for Environmental Externalities Urban Planning, Environmental Health and Hygiene in the Netherlands (Gert de Roo, Jelger Visser, Christian Zuidema) (Z-Library).pdf",
+   "title": "Smart Methods for Environmental Externalities Urban Planning, Environmental Health and Hygiene in the Netherlands",
+   "author": "Gert de Roo, Jelger Visser, Christian Zuidema",
+   "ext": ".pdf",
+   "pages": 232,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "planning"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Street Science - Community Knowledge and Environmental Health Justice (Urban and Industrial Environments) (Jason Corburn) (Z-Library).pdf",
+   "title": "Street Science - Community Knowledge and Environmental Health Justice (Urban and Industrial Environments) (Jason Corburn)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 282,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Urban Design Health and the Therapeutic Environment (J. C. Moughtin etc.) (Z-Library).pdf",
+   "title": "Urban Design Health and the Therapeutic Environment (J. C. Moughtin etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 281,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Urban Health (Sandro Galea, Catherine K. Ettman, David Vlahov) (Z-Library).pdf",
+   "title": "Urban Health",
+   "author": "Sandro Galea, Catherine K. Ettman, David Vlahov",
+   "ext": ".pdf",
+   "pages": 457,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Urbanization and Public Health in China (Mu Li, Yang Feng Wu) (Z-Library).pdf",
+   "title": "Urbanization and Public Health in China",
+   "author": "Mu Li, Yang Feng Wu",
+   "ext": ".pdf",
+   "pages": 401,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "public health"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/教材参考资料2/Walkable Neighborhoods The Link between Public Health, Urban Design, and Transportation (Koichiro Oka, Mohammad Javad Koohsari) (Z-Library).pdf",
+   "title": "Walkable Neighborhoods The Link between Public Health, Urban Design, and Transportation",
+   "author": "Koichiro Oka, Mohammad Javad Koohsari",
+   "ext": ".pdf",
+   "pages": 236,
+   "domain": "urban_public_health",
+   "tags": [
+    "urban",
+    "public health"
+   ]
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/02-smart-methods/source.pdf",
+   "title": "source",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 232,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/02-smart-methods/source_fixed.pdf",
+   "title": "source_fixed",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 231,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/03-creating-great-places/source.pdf",
+   "title": "source",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 213,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/04-urban-health-issues/source.pdf",
+   "title": "source",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 321,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/05-building-american-public-health/source.pdf",
+   "title": "source",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 267,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/06-small-scale-urban-greening/source.pdf",
+   "title": "source",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 271,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/07-urban-public-health/source.pdf",
+   "title": "source",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 385,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/08-urban-health-and-society/source.pdf",
+   "title": "source",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 354,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/09-handbook-global-urban-health/source.pdf",
+   "title": "source",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 841,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "城市环境分析与公共健康/电子书/_recon/smart_methods_fixed.pdf",
+   "title": "smart_methods_fixed",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 231,
+   "domain": "urban_public_health",
+   "tags": []
+  },
+  {
+   "rel": "心理测量手册/常用心理评估量表 (戴晓阳) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "常用心理评估量表 (戴晓阳)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 360,
+   "domain": "psychometrics",
+   "tags": [
+    "评估",
+    "量表"
+   ]
+  },
+  {
+   "rel": "心理测量手册/常用心理评估量表手册 (王孟成  刘拓) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "常用心理评估量表手册 (王孟成  刘拓)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 474,
+   "domain": "psychometrics",
+   "tags": [
+    "评估",
+    "量表"
+   ]
+  },
+  {
+   "rel": "心理测量手册/常用心理评估量表手册【无封面、版权页】 (戴晓阳) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "常用心理评估量表手册【无封面、版权页】 (戴晓阳)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 360,
+   "domain": "psychometrics",
+   "tags": [
+    "评估",
+    "量表"
+   ]
+  },
+  {
+   "rel": "心理测量手册/行为医学量表手册 (张作记主编) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "行为医学量表手册 (张作记主编)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 529,
+   "domain": "psychometrics",
+   "tags": [
+    "量表"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/American Cancer Society complete guide to nutrition for cancer survivors  eating well, staying well during and after cancer (Grant, Barbara L. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "American Cancer Society complete guide to nutrition for cancer survivors  eating well, staying well during and after cancer",
+   "author": "Grant, Barbara L. etc.",
+   "ext": ".pdf",
+   "pages": 376,
+   "domain": "emotion",
+   "tags": [
+    "nutrition",
+    "eat"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/An Introduction to Neuroendocrinology (Michael Wilkinson, Richard E. Brown) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "An Introduction to Neuroendocrinology",
+   "author": "Michael Wilkinson, Richard E. Brown",
+   "ext": ".pdf",
+   "pages": 500,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/developmental_psychoneuroimmunology.pdf",
+   "title": "developmental_psychoneuroimmunology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 17,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog",
+    "developmental"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Fund Human Neuropsych 7th (Author Unknown) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Fund Human Neuropsych 7th (Author Unknown)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 918,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/Hepatobiliary cancer (Blumgart, L. H Fong, Yuman Jarnagin etc.).pdf",
+   "title": "Hepatobiliary cancer",
+   "author": "Blumgart, L. H Fong, Yuman Jarnagin etc.",
+   "ext": ".pdf",
+   "pages": 328,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/Introduction to Psychoneuroimmunology-Second E.pdf",
+   "title": "Introduction to Psychoneuroimmunology-Second E",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 323,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Pathophysiology of Cancer An Interdisciplinary Approach (Nima Rezaei) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Pathophysiology of Cancer An Interdisciplinary Approach (Nima Rezaei)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 705,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/Psycho-Oncology (Jimmie C. Holland, William S. Breitbart etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Psycho-Oncology",
+   "author": "Jimmie C. Holland, William S. Breitbart etc.",
+   "ext": ".pdf",
+   "pages": 809,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/Psycho-Oncology (William Breitbart (editor) etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Psycho-Oncology (William Breitbart (editor) etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 869,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology (Goodkin, Karl., Visser, A. Ph.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Psychoneuroimmunology",
+   "author": "Goodkin, Karl., Visser, A. Ph.",
+   "ext": ".pdf",
+   "pages": 470,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/PsychoNeuroImmunology - Then and Now.pdf",
+   "title": "PsychoNeuroImmunology",
+   "author": "Then and Now",
+   "ext": ".pdf",
+   "pages": 17,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/psychoneuroimmunology stress mentaldisorder an.pdf",
+   "title": "psychoneuroimmunology stress mentaldisorder an",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 470,
+   "domain": "emotion",
+   "tags": [
+    "stress",
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology Stress, Mental Disorders and Health (Karl Goodkin, Adriaan Philip Visser) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Psychoneuroimmunology Stress, Mental Disorders and Health",
+   "author": "Karl Goodkin, Adriaan Philip Visser",
+   "ext": ".pdf",
+   "pages": 470,
+   "domain": "emotion",
+   "tags": [
+    "stress",
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology-Robert Ader-2007.pdf",
+   "title": "Psychoneuroimmunology-Robert Ader-2007",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1291,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology-Robert Ader1991.pdf",
+   "title": "Psychoneuroimmunology-Robert Ader1991",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1215,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology-Systems Biology Approach.pdf",
+   "title": "Psychoneuroimmunology-Systems Biology Approach",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 139,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology.pdf",
+   "title": "Psychoneuroimmunology",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1291,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology_1-300.pdf",
+   "title": "Psychoneuroimmunology_1-300",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 300,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology_1201-1291.pdf",
+   "title": "Psychoneuroimmunology_1201-1291",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 91,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology_301-600.pdf",
+   "title": "Psychoneuroimmunology_301-600",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 300,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology_601-900.pdf",
+   "title": "Psychoneuroimmunology_601-900",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 300,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/Psychoneuroimmunology_901-1200.pdf",
+   "title": "Psychoneuroimmunology_901-1200",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 300,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/The Link between Religion and Health - Psychoneuroimmunology and the Faith Factor (Harold G. Koenig, Harvey J. Cohen) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Link between Religion and Health - Psychoneuroimmunology and the Faith Factor",
+   "author": "Harold G. Koenig, Harvey J. Cohen",
+   "ext": ".pdf",
+   "pages": 318,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心理神经免疫学/The Neuroimmunological Basis of Behavior and Mental Disorders  (Siegel, Allan Zalcman, Steven S) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Neuroimmunological Basis of Behavior and Mental Disorders",
+   "author": "Siegel, Allan Zalcman, Steven S",
+   "ext": ".pdf",
+   "pages": 437,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/The psychoimmunology of cancer  mind and body in the fight for survival (Lewis, Claire E OSullivan, C Barraclough etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The psychoimmunology of cancer  mind and body in the fight for survival",
+   "author": "Lewis, Claire E OSullivan, C Barraclough etc.",
+   "ext": ".pdf",
+   "pages": 464,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/The psychoimmunology of cancer (Claire E. Lewis, Rosalind M. OBrien etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The psychoimmunology of cancer",
+   "author": "Claire E. Lewis, Rosalind M. OBrien etc.",
+   "ext": ".pdf",
+   "pages": 285,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "心理神经免疫学/The Wiley-Blackwell Handbook of Psychoneuroimmunology (Alexander W. Kusnecov, Hymie Anisman) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Wiley-Blackwell Handbook of Psychoneuroimmunology",
+   "author": "Alexander W. Kusnecov, Hymie Anisman",
+   "ext": ".pdf",
+   "pages": 554,
+   "domain": "emotion",
+   "tags": [
+    "psychoneuroimmunolog"
+   ]
+  },
+  {
+   "rel": "心象启悟系统参考书/塔罗占卜系统课之三【塔罗入门】（下） (塔罗占卜系统课之三【塔罗入门】（下）.pdf) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "塔罗占卜系统课之三【塔罗入门】（下） (塔罗占卜系统课之三【塔罗入门】（下）.pdf)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 33,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "心象启悟系统参考书/塔罗占卜系统课之二【塔罗入门】（中） (塔罗占卜系统课之二【塔罗入门】（中）.pdf) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "塔罗占卜系统课之二【塔罗入门】（中） (塔罗占卜系统课之二【塔罗入门】（中）.pdf)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 34,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "心象启悟系统参考书/塔罗葵花宝典 12周年纪念版 (向日葵（蔡桑妮）) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "塔罗葵花宝典 12周年纪念版 (向日葵（蔡桑妮）)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 297,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "心象启悟系统参考书/塔罗读牌21式 (Mary K Greer) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "塔罗读牌21式 (Mary K Greer)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 6,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "心象启悟系统参考书/塔羅全書 (修訂版)：如何解開塔羅的秘密  塔罗全书（修订版）：如何解开塔罗的秘密 (瑞秋·波拉克 (Rachel Pollack)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "塔羅全書 (修訂版)：如何解開塔羅的秘密  塔罗全书（修订版）：如何解开塔罗的秘密 (瑞秋·波拉克 (Rachel Pollack))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 194,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "心象启悟系统参考书/跟着大师学塔罗宫廷牌 (玛莉．K．格瑞尔汤姆．利得) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "跟着大师学塔罗宫廷牌 (玛莉．K．格瑞尔汤姆．利得)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 414,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "心象启悟系统参考书/跟着大师学塔罗逆位牌 (玛莉．K．格瑞尔) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "跟着大师学塔罗逆位牌 (玛莉．K．格瑞尔)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 455,
+   "domain": "psychology_core",
+   "tags": []
+  },
+  {
+   "rel": "情绪/Emotion and Value (Sabine Roeser, Cain Todd)/Emotion and Value (Sabine Roeser, Cain Todd) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Emotion and Value",
+   "author": "Sabine Roeser, Cain Todd",
+   "ext": ".pdf",
+   "pages": 273,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/Emotion and Value (Sabine Roeser, Cain Todd)/Emotional Intelligence A Practical Guide on How to Control Your Emotions and Achieve Lifelong Social Success (Edward J. Watson) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Emotional Intelligence A Practical Guide on How to Control Your Emotions and Achieve Lifelong Social Success (Edward J. Watson)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 50,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "emotional",
+    "social"
+   ]
+  },
+  {
+   "rel": "情绪/情绪心理学Strongman/The Psychology of Emotion From Everyday Life to Theory (Kenneth T. Strongman) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Psychology of Emotion From Everyday Life to Theory (Kenneth T. Strongman)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 340,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/A General Theory of Emotions and Social Life (Warren D. TenHouten) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "A General Theory of Emotions and Social Life (Warren D. TenHouten)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 326,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "social"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/A Sociology of Religious Emotion (Ole Riis, Linda Woodhead) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "A Sociology of Religious Emotion",
+   "author": "Ole Riis, Linda Woodhead",
+   "ext": ".pdf",
+   "pages": 277,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Affective Neuroscience - The Foundations of Human and Animal Emotions (Series in Affective Science) (Panksepp, Jaak) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Affective Neuroscience - The Foundations of Human and Animal Emotions (Series in Affective Science) (Panksepp, Jaak)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 240,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "affect"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/An Invitation to the Sociology of Emotions, 2nd (Scott R. Harris) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "An Invitation to the Sociology of Emotions, 2nd (Scott R. Harris)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 141,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Emotion in the Human Face. Guidelines for Research and an Integration of Findings (Paul Ekman, Wallace V. Friesen etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Emotion in the Human Face. Guidelines for Research and an Integration of Findings",
+   "author": "Paul Ekman, Wallace V. Friesen etc.",
+   "ext": ".pdf",
+   "pages": 179,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Emotion-Oriented Systems.pdf",
+   "title": "Emotion-Oriented Systems",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 331,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Emotional Design -Why We Love or Hate Everyday Things.pdf",
+   "title": "Emotional Design -Why We Love or Hate Everyday Things",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 268,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "emotional"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Emotional Health and Well-Being A Practical Guide for Schools (Professor Helen Cowie etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Emotional Health and Well-Being A Practical Guide for Schools (Professor Helen Cowie etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 241,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "emotional"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Emotional Intelligence Science and Myth - illustrated edition - Gerald Matthews, Moshe Zeidner, Richard D. Roberts (The MIT Press) - 2003 [9780262134187].pdf",
+   "title": "Emotional Intelligence Science and Myth - illustrated edition - Gerald Matthews, Moshe Zeidner, Richard D. Roberts (The MIT Press) - 2003 [9780262134187]",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 719,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "emotional"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Emotions, the Social Bond, and Human Reality PartWhole Analysis (Thomas J. Scheff) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Emotions, the Social Bond, and Human Reality PartWhole Analysis (Thomas J. Scheff)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 262,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "social"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Evidence-Based School Mental Health Services_Affect Education, Emotion Regulation Training, and Cognitive Behavioral Therapy - Springer(2011).pdf",
+   "title": "Evidence-Based School Mental Health Services_Affect Education, Emotion Regulation Training, and Cognitive Behavioral Therapy",
+   "author": "Springer(2011)",
+   "ext": ".pdf",
+   "pages": 316,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "affect",
+    "training",
+    "cognitive"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Explaining Emotions (Amélie O. Rorty) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Explaining Emotions (Amélie O. Rorty)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 553,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Gross J (Ed) - Handbook Of Emotion Regulation (Guilford, 2007).pdf",
+   "title": "Gross J (Ed) - Handbook Of Emotion Regulation",
+   "author": "Guilford, 2007",
+   "ext": ".pdf",
+   "pages": 673,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Handbook of Cognition and Emotion (Michael D. Robinson, Edward R. Watkins etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Handbook of Cognition and Emotion",
+   "author": "Michael D. Robinson, Edward R. Watkins etc.",
+   "ext": ".pdf",
+   "pages": 610,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Handbook of Communication and Emotion. Research, Theory, Applications, and Contexts ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Handbook of Communication and Emotion. Research, Theory, Applications, and Contexts ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 592,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Handbook of emotion, adult development, and aging (Carol Magai, Susan H. McFadden) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Handbook of emotion, adult development, and aging",
+   "author": "Carol Magai, Susan H. McFadden",
+   "ext": ".pdf",
+   "pages": 493,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Handbook of Music and Emotion Theory, Research, Applications (Affective Science) (Patrik N. Juslin, John Sloboda) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Handbook of Music and Emotion Theory, Research, Applications (Affective Science) (Patrik N. Juslin, John Sloboda)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 990,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "affect"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Handbook of the Sociology of Emotions Volume II (Jan E. Stets, Jonathan H. Turner) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Handbook of the Sociology of Emotions Volume II",
+   "author": "Jan E. Stets, Jonathan H. Turner",
+   "ext": ".pdf",
+   "pages": 569,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Handbook Of The Sociology Of Emotions.pdf",
+   "title": "Handbook Of The Sociology Of Emotions",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 664,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Handbook-of-Emotions.pdf",
+   "title": "Handbook-of-Emotions",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 864,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/How Emotions Are Made (Lisa Feldman Barrett) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "How Emotions Are Made (Lisa Feldman Barrett)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 447,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/International Handbook of Emotions in Education (Reinhard Pekrun (editor) etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "International Handbook of Emotions in Education (Reinhard Pekrun (editor) etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 709,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Research Handbook on the Sociology of Emotion  Institutions and Emotional Rule Regimes (Helena Flam) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Research Handbook on the Sociology of Emotion  Institutions and Emotional Rule Regimes (Helena Flam)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 457,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "emotional"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Sociology Through Emotions A Concise Reader (Scott R. Harris) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Sociology Through Emotions A Concise Reader (Scott R. Harris)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 335,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/The Cambridge Handbook of Human Affective Neuroscience (Jorge Armony, Patrik Vuilleumier (eds.)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Cambridge Handbook of Human Affective Neuroscience (Jorge Armony, Patrik Vuilleumier (eds.))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 698,
+   "domain": "emotion",
+   "tags": [
+    "affect"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/The Emotional Life of Your Brain How Its Unique Patterns Affect the Way You Think, Feel, and Live--and How You Can Change Them (Richard J. Davidson) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Emotional Life of Your Brain How Its Unique Patterns Affect the Way You Think, Feel, and Live--and How You Can Change Them (Richard J. Davidson)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 23,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "affect",
+    "emotional"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/The Emotions in the Classics of Sociology A Study in Social Theory (Massimo Cerulo, Adrian Scribano) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Emotions in the Classics of Sociology A Study in Social Theory",
+   "author": "Massimo Cerulo, Adrian Scribano",
+   "ext": ".pdf",
+   "pages": 203,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "social"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/The History of Emotions An Introduction (Jan Plamper, Keith Tribe) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The History of Emotions An Introduction",
+   "author": "Jan Plamper, Keith Tribe",
+   "ext": ".pdf",
+   "pages": 369,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/The Measurement of Affect, Mood, and Emotion (Panteleimon Ekkekakis) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Measurement of Affect, Mood, and Emotion (Panteleimon Ekkekakis)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 230,
+   "domain": "emotion",
+   "tags": [
+    "emotion",
+    "affect",
+    "mood"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/The Nature of Emotion Fundamental Questions (Andrew S. Fox, Regina C. Lapate etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Nature of Emotion Fundamental Questions",
+   "author": "Andrew S. Fox, Regina C. Lapate etc.",
+   "ext": ".pdf",
+   "pages": 633,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/The Navigation of Feeling - A Framework for the History of Emotions (William M. Reddy) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Navigation of Feeling",
+   "author": "A Framework for the History of Emotions (William M. Reddy)",
+   "ext": ".pdf",
+   "pages": 396,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/The New Evolutionary Sociology Recent and Revitalized Theoretical and Methodological Approaches (Jonathan H. Turner, Richard S. Machalek) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The New Evolutionary Sociology Recent and Revitalized Theoretical and Methodological Approaches",
+   "author": "Jonathan H. Turner, Richard S. Machalek",
+   "ext": ".pdf",
+   "pages": 480,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "情绪/新增情绪/The Sociology of Emotions (Ann Brooks) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Sociology of Emotions (Ann Brooks)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 128,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "情绪/新增情绪/Thinking about the emotions  a philosophical history (Cohen, Alix Stern, Robert) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Thinking about the emotions  a philosophical history",
+   "author": "Cohen, Alix Stern, Robert",
+   "ext": ".pdf",
+   "pages": 332,
+   "domain": "emotion",
+   "tags": [
+    "emotion"
+   ]
+  },
+  {
+   "rel": "气功/(NEW)Chinese Medical Qigong Ther_ (Z-Library)-1.pdf",
+   "title": "(NEW)Chinese Medical Qigong Ther_ -1",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1295,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "气功/(NEW)Chinese medical Qigong ther_ (Z-Library)-2.pdf",
+   "title": "(NEW)Chinese medical Qigong ther_ -2",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1284,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "气功/(NEW)Chinese Medical Qigong Ther_ (Z-Library)-4.pdf",
+   "title": "(NEW)Chinese Medical Qigong Ther_ -4",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1222,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "气功/(NEW)Chinese Medical Qigong Volu_ (Z-Library)-3.pdf",
+   "title": "(NEW)Chinese Medical Qigong Volu_ -3",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1204,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "气功/(NEW)Opening Up Your Third Eye A_ (Z-Library).pdf",
+   "title": "(NEW)Opening Up Your Third Eye A",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 32,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "气功/The Pineal Gland and its En_ (Z-Library).pdf",
+   "title": "The Pineal Gland and its En",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 600,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/Personalised Health Care Fostering Precision Medicine Advancements for Gaining Population Health Impact ( etc.) (Z-Library).epub",
+   "title": "Personalised Health Care Fostering Precision Medicine Advancements for Gaining Population Health Impact ( etc.)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 11,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/精准医学出版工程 精准医学基础系列（共9册） ( etc.) (Z-Library).epub",
+   "title": "精准医学出版工程 精准医学基础系列（共9册） ( etc.)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 238,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/精准医疗 ([美]格伦·德弗里斯；杰瑞米·布莱克曼) (Z-Library).epub",
+   "title": "精准医疗 ([美]格伦·德弗里斯；杰瑞米·布莱克曼)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 32,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/Fitness Walking and Bodyweight Exercises Supercharge Your Fitness, Build Body Strength, and Live Longer (Frank S. Ring) (Z-Library).epub",
+   "title": "Fitness Walking and Bodyweight Exercises Supercharge Your Fitness, Build Body Strength, and Live Longer (Frank S. Ring)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 51,
+   "domain": "health_behavior",
+   "tags": [
+    "exercise",
+    "fitness"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/HMS-WOHE_Brochure_B2C.pdf",
+   "title": "HMS-WOHE_Brochure_B2C",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 12,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/ICF Core Coaching Competencies.pdf",
+   "title": "ICF Core Coaching Competencies",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 11,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/健康教练Lifestyle wellness coaching (James Gavin Madeleine Mcbrearty) (Z-Library).pdf",
+   "title": "健康教练Lifestyle wellness coaching (James Gavin Madeleine Mcbrearty)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 275,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "coaching",
+    "wellness",
+    "健康教练"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/哈佛医学院健康教练_Brochure_B2C_04-12-26.pdf",
+   "title": "哈佛医学院健康教练_Brochure_B2C_04-12-26",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 11,
+   "domain": "health_behavior",
+   "tags": [
+    "健康教练"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/握力与健康/Association of handgrip strength asymmetry and weakness with intrinsic.pdf",
+   "title": "Association of handgrip strength asymmetry and weakness with intrinsic",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 8,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/握力与健康/hand.pdf",
+   "title": "hand",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 7,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/握力与健康/Importance of Handgrip Strength as a.pdf",
+   "title": "Importance of Handgrip Strength as a",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/握力与健康/Replacement of sedentary behavior cause-specific mortality.pdf",
+   "title": "Replacement of sedentary behavior cause-specific mortality",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 14,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/握力与健康/The grip on healthspan Handgrip strength as a vital sign of aging.pdf",
+   "title": "The grip on healthspan Handgrip strength as a vital sign of aging",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 3,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/握力与健康/手握力与死亡率.pdf",
+   "title": "手握力与死亡率",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 11,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/365 Ways to Be Your Own Life Coach A Programme for Personal and Professional Growth - in Just a Few Minutes a Day (David Lawrence Preston) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "365 Ways to Be Your Own Life Coach A Programme for Personal and Professional Growth",
+   "author": "in Just a Few Minutes a Day (David Lawrence Preston)",
+   "ext": ".pdf",
+   "pages": 242,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Ace health coach manual  the ultimate guide to wellness, fitness,  lifestyle change ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Ace health coach manual  the ultimate guide to wellness, fitness,  lifestyle change ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 750,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "wellness",
+    "fitness"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coach Us Essential Coaching Tools. (Coach U, Inc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Coach Us Essential Coaching Tools.",
+   "author": "Coach U, Inc.",
+   "ext": ".pdf",
+   "pages": 542,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching (James Flaherty) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Coaching (James Flaherty)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 277,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching a to Z The Extraordinary Use of Ordinary Words (Haesun Moon) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Coaching a to Z The Extraordinary Use of Ordinary Words (Haesun Moon)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 91,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching for Educator Wellness A Guide to Supporting New and Experienced Teachers (Tina H. Boogren) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Coaching for Educator Wellness A Guide to Supporting New and Experienced Teachers (Tina H. Boogren)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 22,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching",
+    "wellness"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching Handbook - An Action Kit for Trainers and Managers (Sara Thorpe, Jackie Clifford) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Coaching Handbook - An Action Kit for Trainers and Managers",
+   "author": "Sara Thorpe, Jackie Clifford",
+   "ext": ".pdf",
+   "pages": 238,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching Life-Changing Small Group Leaders (Bill Donahue, Greg Bowman) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Coaching Life-Changing Small Group Leaders",
+   "author": "Bill Donahue, Greg Bowman",
+   "ext": ".epub",
+   "pages": 46,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching Manual - The Definitive Guide to the Process, Principles, Skills of Personal Coaching (Julie Starr) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Coaching Manual - The Definitive Guide to the Process, Principles, Skills of Personal Coaching (Julie Starr)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 257,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching Mentoring And Managing Breakthrough Strategies To Solve Performance Problems And Build (Micki Holliday) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Coaching Mentoring And Managing Breakthrough Strategies To Solve Performance Problems And Build (Micki Holliday)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 300,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching Questions A Coachs Guide to Powerful Asking Skills (Tony Stoltzfus [Stoltzfus, Tony]) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Coaching Questions A Coachs Guide to Powerful Asking Skills",
+   "author": "Tony Stoltzfus [Stoltzfus, Tony]",
+   "ext": ".epub",
+   "pages": 66,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Coaching to Empower Teachers  A Framework for Improving Instruction and Well-Being (Catherine Hart, Fredrica Nash) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Coaching to Empower Teachers  A Framework for Improving Instruction and Well-Being",
+   "author": "Catherine Hart, Fredrica Nash",
+   "ext": ".pdf",
+   "pages": 253,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Cognitive coaching  developing self-directed leaders and learners (Costa, Arthur L) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Cognitive coaching  developing self-directed leaders and learners",
+   "author": "Costa, Arthur L",
+   "ext": ".pdf",
+   "pages": 416,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching",
+    "cognitive"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Creative Career Coaching Theory into Practice (Liane Hambly  Ciara Bomford) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Creative Career Coaching Theory into Practice (Liane Hambly  Ciara Bomford)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 41,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching",
+    "eat"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Existential Wellness Coaching A Guide to Helping Clients Make Meaning and Live Authentically (Eric Maisel) (z-library.sk, 1lib.sk, z-lib.sk) (1).epub",
+   "title": "Existential Wellness Coaching A Guide to Helping Clients Make Meaning and Live Authentically (Eric Maisel) (1)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 28,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching",
+    "wellness"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/How Coaching Works (Oconnor, Joseph) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "How Coaching Works",
+   "author": "Oconnor, Joseph",
+   "ext": ".pdf",
+   "pages": 275,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Leadership Team Coaching (Peter Hawkins) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Leadership Team Coaching (Peter Hawkins)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 42,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Lifestyle fitness coaching (Gavin, James, 1942-) (z-library.sk, 1lib.sk, z-lib.sk) (1).pdf",
+   "title": "Lifestyle fitness coaching",
+   "author": "Gavin, James, 1942-",
+   "ext": ".pdf",
+   "pages": 300,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "coaching",
+    "fitness"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Masterful Health and Wellness Coaching Deepening Your Craft (Michael Arloski) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Masterful Health and Wellness Coaching Deepening Your Craft (Michael Arloski)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 415,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching",
+    "wellness"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Motivational Interviewing in Life and Health Coaching A Guide to Effective Practice ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Motivational Interviewing in Life and Health Coaching A Guide to Effective Practice ( etc.)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 52,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Psychological dimensions of executive coaching (Peter Bluckert) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Psychological dimensions of executive coaching (Peter Bluckert)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 173,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/The Art of Coaching Effective Strategies for School Transformation (Elena Aguilar) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Art of Coaching Effective Strategies for School Transformation (Elena Aguilar)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 38,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/The Coaching Habit Say Less, Ask More  Change the Way You Lead Forever (Michael Bungay Stanier) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Coaching Habit Say Less, Ask More  Change the Way You Lead Forever (Michael Bungay Stanier)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 32,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching",
+    "habit"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/The Coaching Questions Handbook 150 Powerful Questions for Life Coaching and Personal Growth (powerful questions, coaching… (Tim Hanson, Sara Stephens) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Coaching Questions Handbook 150 Powerful Questions for Life Coaching and Personal Growth (powerful questions, coaching…",
+   "author": "Tim Hanson, Sara Stephens",
+   "ext": ".epub",
+   "pages": 19,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/The New Teachers Guide to Overcoming Common Challenges Curated Advice From 100+ Award-Winning Teachers (Quinzio-Zafran, Anna M.  Wilkins etc.) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The New Teachers Guide to Overcoming Common Challenges Curated Advice From 100+ Award-Winning Teachers",
+   "author": "Quinzio-Zafran, Anna M.  Wilkins etc.",
+   "ext": ".epub",
+   "pages": 23,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/The professionals guide to health and wellness coaching  empower transformation through lifestyle behavior change (Unknown) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The professionals guide to health and wellness coaching  empower transformation through lifestyle behavior change (Unknown)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 586,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "coaching",
+    "wellness"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列/Wellness coaching for lasting lifestyle change (Arloski, Michael, author) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Wellness coaching for lasting lifestyle change",
+   "author": "Arloski, Michael, author",
+   "ext": ".pdf",
+   "pages": 326,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "coaching",
+    "wellness"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Ancient Wisdom for Modern Minds Coaching Conversations for Executive and Life Coaches (James Carlopio) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Ancient Wisdom for Modern Minds Coaching Conversations for Executive and Life Coaches (James Carlopio)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 129,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Be Your Own Best Life Coach Take charge and live the life you always wanted (Jackee Holder) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Be Your Own Best Life Coach Take charge and live the life you always wanted (Jackee Holder)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 64,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Becoming a Professional Life Coach Lessons from the Institute of Life Coach Training (Diane S. Menendez, Patrick Williams) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Becoming a Professional Life Coach Lessons from the Institute of Life Coach Training",
+   "author": "Diane S. Menendez, Patrick Williams",
+   "ext": ".epub",
+   "pages": 31,
+   "domain": "health_behavior",
+   "tags": [
+    "training"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Coach Builder How to Turn Your Expertise Into a Profitable Coaching Career (Donald Miller) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Coach Builder How to Turn Your Expertise Into a Profitable Coaching Career (Donald Miller)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 24,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Coach Lessons on the Game of Life (Michael Lewis) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Coach Lessons on the Game of Life (Michael Lewis)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 11,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Coaching - Coaching and Training your Work Team - 5Ed - Institute of Leadership  Management (Institute of Leadership  Mana) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Coaching - Coaching and Training your Work Team - 5Ed - Institute of Leadership  Management (Institute of Leadership  Mana)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 113,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching",
+    "training"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Coaching and Mentoring Theory and Practice (Robert Garvey, Paul Stokes, David Megginson) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Coaching and Mentoring Theory and Practice",
+   "author": "Robert Garvey, Paul Stokes, David Megginson",
+   "ext": ".epub",
+   "pages": 37,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Coaching for Performance The Principles and Practices of Coaching and Leadership (John Whitmore) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Coaching for Performance The Principles and Practices of Coaching and Leadership (John Whitmore)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 45,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Effective Group Coaching - Tried and Tested Tools and Resources for Optimum Coaching Results. (Jennifer J. Britton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Effective Group Coaching - Tried and Tested Tools and Resources for Optimum Coaching Results. (Jennifer J. Britton)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 301,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching",
+    "test"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Growing Agile A Coachs Guide to Agile Requirements (Growing Agile A Coachs Guide Series Book 3) (Samantha Laing  Karen Greaves) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Growing Agile A Coachs Guide to Agile Requirements (Growing Agile A Coachs Guide Series Book 3) (Samantha Laing  Karen Greaves)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 25,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Growing Agile A Coachs Guide to Agile Testing (Samantha Laing  Karen Greaves) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Growing Agile A Coachs Guide to Agile Testing (Samantha Laing  Karen Greaves)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 26,
+   "domain": "health_behavior",
+   "tags": [
+    "test"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/How We Learn to Move A Revolution in the Way We Coach  Practice Sports Skills (Rob Gray) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "How We Learn to Move A Revolution in the Way We Coach  Practice Sports Skills (Rob Gray)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 290,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/Me Time Life Coach Yourself to Success (Barrie Pearson, Neil Thomas) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Me Time Life Coach Yourself to Success",
+   "author": "Barrie Pearson, Neil Thomas",
+   "ext": ".pdf",
+   "pages": 214,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/The Book of Coaching For Extraordinary Coaches (Ajit Nawalkha, Neeta Bhushan) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Book of Coaching For Extraordinary Coaches",
+   "author": "Ajit Nawalkha, Neeta Bhushan",
+   "ext": ".pdf",
+   "pages": 235,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/The Coaching Leader Coaching Skills for Leading through Complexity (Ian Day) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Coaching Leader Coaching Skills for Leading through Complexity (Ian Day)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 221,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/The Coaching Manual The Definitive Guide to The Process, Principles and Skills of Personal Coaching (Julie Starr) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Coaching Manual The Definitive Guide to The Process, Principles and Skills of Personal Coaching (Julie Starr)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 257,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/The Coaching Mindset 8 Ways to Think Like a Coach (Chad Hall) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Coaching Mindset 8 Ways to Think Like a Coach (Chad Hall)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 15,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/The Coachs Way The Art and Practice of Powerful Coaching in Any Field (Eric Maisel) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Coachs Way The Art and Practice of Powerful Coaching in Any Field (Eric Maisel)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 80,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/The Coach’s Guide to Teaching (Doug Lemov) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Coach’s Guide to Teaching (Doug Lemov)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 253,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/The Life Coaching Connection How Coaching Changes Lives (Steve Chandler) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Life Coaching Connection How Coaching Changes Lives (Steve Chandler)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 61,
+   "domain": "health_behavior",
+   "tags": [
+    "coaching"
+   ]
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/The Successful Coach - Insider Secrets to Becoming a Top Coach (Terri Levine, Larina Kase, Joe Vitale) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Successful Coach - Insider Secrets to Becoming a Top Coach",
+   "author": "Terri Levine, Larina Kase, Joe Vitale",
+   "ext": ".pdf",
+   "pages": 240,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/健康教练/新增健康教练系列2/You Coach You  How to Overcome Challenges and Take Control of Your Career (Helen Tupper Sarah Ellis) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "You Coach You  How to Overcome Challenges and Take Control of Your Career (Helen Tupper Sarah Ellis)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 26,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/(NEW)Encyclopedia of Lifestyle Medicine and Health (James M. Rippe, MD) (Z-Library) (1).pdf",
+   "title": "(NEW)Encyclopedia of Lifestyle Medicine and Health",
+   "author": "James M. Rippe, MD",
+   "ext": ".pdf",
+   "pages": 2509,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Counselling and Medical Decision-Making in the Era of Personalised Medicine A Practice-Oriented Guide (Giovanni Boniolo, Virginia Sanchini (eds.)) (Z-Library).pdf",
+   "title": "Counselling and Medical Decision-Making in the Era of Personalised Medicine A Practice-Oriented Guide (Giovanni Boniolo, Virginia Sanchini (eds.))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 129,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Digital Health in Focus of Predictive, Preventive and Personalised Medicine (Lotfi Chaari) (Z-Library).pdf",
+   "title": "Digital Health in Focus of Predictive, Preventive and Personalised Medicine (Lotfi Chaari)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 176,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Encyclopedia of Lifestyle Medicine and Health (James M. Rippe, MD) (Z-Library) (1).epub",
+   "title": "Encyclopedia of Lifestyle Medicine and Health",
+   "author": "James M. Rippe, MD",
+   "ext": ".epub",
+   "pages": 50,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Integrating Lifestyle Medicine in Cardiovascular Health and Disease Prevention (James M. Rippe) (Z-Library).pdf",
+   "title": "Integrating Lifestyle Medicine in Cardiovascular Health and Disease Prevention (James M. Rippe)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 297,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "prevention"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Lifestyle Medicine Fourth Edition (Edited by James M. Rippe  MD) (Z-Library) (1).pdf",
+   "title": "Lifestyle Medicine Fourth Edition (Edited by James M. Rippe  MD) (1)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 1495,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Lifestyle MedicineLifestyle,the Environment and PreventiveMedicine in Health and Disease.pdf",
+   "title": "Lifestyle MedicineLifestyle,the Environment and PreventiveMedicine in Health and Disease",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 482,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Lifestyle Nutrition • Eating for Good Health by Lowering the Risk of Chronic Diseases (James M. Rippe) (Z-Library).pdf",
+   "title": "Lifestyle Nutrition • Eating for Good Health by Lowering the Risk of Chronic Diseases (James M. Rippe)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 519,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "nutrition",
+    "eat"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Manual of Lifestyle Medicine (James M. Rippe) (Z-Library).pdf",
+   "title": "Manual of Lifestyle Medicine (James M. Rippe)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 317,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Nutrition for Sport  Exercise, Fifth Edition (Marie Dunford J. Andrew Doyle) (Z-Library).pdf",
+   "title": "Nutrition for Sport  Exercise, Fifth Edition (Marie Dunford J. Andrew Doyle)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 626,
+   "domain": "health_behavior",
+   "tags": [
+    "exercise",
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Nutritional Counseling for Lifestyle Change (Linda Snetselaar) (Z-Library) (1).pdf",
+   "title": "Nutritional Counseling for Lifestyle Change (Linda Snetselaar) (1)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 170,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Nutritional Psychology Understanding the Relationship Between Food and Mental Health (Andrea Cook  Jennifer Champion) (Z-Library) (1).pdf",
+   "title": "Nutritional Psychology Understanding the Relationship Between Food and Mental Health (Andrea Cook  Jennifer Champion) (1)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 283,
+   "domain": "health_behavior",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Personalised Health Care Fostering Precision Medicine Advancements for Gaining Population Health Impact (Stefania Boccia, Róza Ádány, Paolo Villari etc.) (Z-Library).pdf",
+   "title": "Personalised Health Care Fostering Precision Medicine Advancements for Gaining Population Health Impact",
+   "author": "Stefania Boccia, Róza Ádány, Paolo Villari etc.",
+   "ext": ".pdf",
+   "pages": 135,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Positive Health 100+ Research-Based Positive Psychology and Lifestyle Medicine Tools to Enhance Your Wellbeing ( etc.) (Z-Library) (1).pdf",
+   "title": "Positive Health 100+ Research-Based Positive Psychology and Lifestyle Medicine Tools to Enhance Your Wellbeing ( etc.) (1)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 232,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/Textbook of Lifestyle Medicine (Labros S. Sidossis, Stefanos N. Kales) (Z-Library).pdf",
+   "title": "Textbook of Lifestyle Medicine",
+   "author": "Labros S. Sidossis, Stefanos N. Kales",
+   "ext": ".pdf",
+   "pages": 281,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/The Lifestyle Medicine Toolbox (Z. Altug) (Z-Library).pdf",
+   "title": "The Lifestyle Medicine Toolbox (Z. Altug)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 370,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/The Psychology of Food Choice (Frontiers in Nutritional Science) (R. Shepherd, M. Raats) (Z-Library).pdf",
+   "title": "The Psychology of Food Choice (Frontiers in Nutritional Science) (R. Shepherd, M. Raats)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 410,
+   "domain": "health_behavior",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "生活方式医学/生活方式医学/健康教练Lifestyle wellness coaching (James Gavin Madeleine Mcbrearty) (Z-Library).pdf",
+   "title": "健康教练Lifestyle wellness coaching (James Gavin Madeleine Mcbrearty)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 275,
+   "domain": "health_behavior",
+   "tags": [
+    "lifestyle",
+    "coaching",
+    "wellness",
+    "健康教练"
+   ]
+  },
+  {
+   "rel": "生物节律/An Introduction to Biological Rhythms (John Palmer (Auth.)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "An Introduction to Biological Rhythms (John Palmer (Auth.))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 383,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/An Introduction to the History of Chronobiology, Volume 1 Biological Rhythms Emerge as a Subject of Scientific Research (Jole Shackelford) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "An Introduction to the History of Chronobiology, Volume 1 Biological Rhythms Emerge as a Subject of Scientific Research (Jole Shackelford)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 329,
+   "domain": "health_behavior",
+   "tags": [
+    "chronobiology"
+   ]
+  },
+  {
+   "rel": "生物节律/An Introduction to the History of Chronobiology, Volume 2  Biological Rhythms in Animals and Humans (Jole Shackelford) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "An Introduction to the History of Chronobiology, Volume 2  Biological Rhythms in Animals and Humans (Jole Shackelford)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 388,
+   "domain": "health_behavior",
+   "tags": [
+    "chronobiology"
+   ]
+  },
+  {
+   "rel": "生物节律/Biological Clocks, Rhythms, and Oscillations The Theory of Biological Timekeeping (Daniel B Forger) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Biological Clocks, Rhythms, and Oscillations The Theory of Biological Timekeeping (Daniel B Forger)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 369,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Biological rhythms and behavior (Mendlewicz, J. (Julien) Praag etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Biological rhythms and behavior (Mendlewicz, J. (Julien) Praag etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 160,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Biological rhythms and exercise (Reilly, Thomas, 1941-2009, Atkinson etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Biological rhythms and exercise",
+   "author": "Reilly, Thomas, 1941-2009, Atkinson etc.",
+   "ext": ".pdf",
+   "pages": 180,
+   "domain": "health_behavior",
+   "tags": [
+    "exercise"
+   ]
+  },
+  {
+   "rel": "生物节律/Biological rhythms and mental disorders (Kupfer, David J., 1941- Monk etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Biological rhythms and mental disorders",
+   "author": "Kupfer, David J., 1941- Monk etc.",
+   "ext": ".pdf",
+   "pages": 390,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/BIOLOGICAL RHYTHMS AND PSYCHIATRY (Thomas A. Wehr  Frederick K. Goodwin [Wehr etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "BIOLOGICAL RHYTHMS AND PSYCHIATRY (Thomas A. Wehr  Frederick K. Goodwin [Wehr etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 74,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Biological rhythms, sleep, and hypnosis (Green, Simon (Simon Lomas)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Biological rhythms, sleep, and hypnosis (Green, Simon (Simon Lomas))",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 204,
+   "domain": "health_behavior",
+   "tags": [
+    "sleep",
+    "green"
+   ]
+  },
+  {
+   "rel": "生物节律/Circadian Rhythms and Biological Clocks Part A, (Amita Sehgal) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Circadian Rhythms and Biological Clocks Part A, (Amita Sehgal)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 460,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Circadian Rhythms and Biological Clocks Part B (Sehgal, Amita) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Circadian Rhythms and Biological Clocks Part B",
+   "author": "Sehgal, Amita",
+   "ext": ".pdf",
+   "pages": 389,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Cooking the RealAge Way Turn back your biological clock with more than 80 delicious and easy recipes (Michael F. Roizen, John La Puma) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Cooking the RealAge Way Turn back your biological clock with more than 80 delicious and easy recipes",
+   "author": "Michael F. Roizen, John La Puma",
+   "ext": ".pdf",
+   "pages": 377,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Molecular Biology of Circadian Rhythms (Amita Sehgal) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Molecular Biology of Circadian Rhythms (Amita Sehgal)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 286,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Regenerate Rewind Your Biological Clock and Reverse Chronic Disease with the New Biology (Sayer Ji) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Regenerate Rewind Your Biological Clock and Reverse Chronic Disease with the New Biology (Sayer Ji)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 69,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Rhythms of Life The Biological Clocks that Control the Daily Lives of Every Living Thing (Russell G. Foster, Leon Kreitzman) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Rhythms of Life The Biological Clocks that Control the Daily Lives of Every Living Thing",
+   "author": "Russell G. Foster, Leon Kreitzman",
+   "ext": ".pdf",
+   "pages": 296,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/Seasons of life  the biological rhythms that enable living things to thrive and survive (Foster, Russell G. Kreitzman, Leon) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Seasons of life  the biological rhythms that enable living things to thrive and survive",
+   "author": "Foster, Russell G. Kreitzman, Leon",
+   "ext": ".epub",
+   "pages": 28,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "生物节律/The Living Clock The Orchestrator of Biological Rhythms (John D. Palmer) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Living Clock The Orchestrator of Biological Rhythms (John D. Palmer)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 177,
+   "domain": "health_behavior",
+   "tags": []
+  },
+  {
+   "rel": "糖尿病/50 Diabetes Myths That Can Ruin Your Life - And the 50 Diabetes Truths That Can Save It (Riva Greenberg) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "50 Diabetes Myths That Can Ruin Your Life - And the 50 Diabetes Truths That Can Save It (Riva Greenberg)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 337,
+   "domain": "nutrition",
+   "tags": [
+    "diabet",
+    "green"
+   ]
+  },
+  {
+   "rel": "糖尿病/Busting the Diabetes Myth The Natural Way to Reverse Type 2 Diabetes and Prediabetes (David Cavan) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Busting the Diabetes Myth The Natural Way to Reverse Type 2 Diabetes and Prediabetes (David Cavan)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 39,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Diabetes ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Diabetes ( etc.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 258,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Diabetes For Dummies (Simon Poole, Amy Riolo, Alan L. Rubin) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Diabetes For Dummies",
+   "author": "Simon Poole, Amy Riolo, Alan L. Rubin",
+   "ext": ".pdf",
+   "pages": 451,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Diabetes Management How to Stop Your Diabetes Naturally Lower Your Blood Sugar and Reverse Diabetes Fast (Katie Lenhart) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Diabetes Management How to Stop Your Diabetes Naturally Lower Your Blood Sugar and Reverse Diabetes Fast (Katie Lenhart)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 28,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Diabetic Cookbook Over 355 Diabetes Type 2 Quick  Easy Gluten Free Low Cholesterol Whole Foods Diabetic Recipes full of… (Don Orwell) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Diabetic Cookbook Over 355 Diabetes Type 2 Quick  Easy Gluten Free Low Cholesterol Whole Foods Diabetic Recipes full of… (Don Orwell)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 474,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Dr. Sebi The Complete Guide to Naturally Detox the Liver, Reverse Diabetes and High Blood Pressure Fight Herpes and HIV by… (Catrin Hendry) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Dr. Sebi The Complete Guide to Naturally Detox the Liver, Reverse Diabetes and High Blood Pressure Fight Herpes and HIV by… (Catrin Hendry)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 38,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Fix-It and Forget-It Healthy Slow Cooker Cookbook 150 Whole Food Recipes for Paleo, Vegan, Gluten-Free, and Diabetic-Friendly… (Hope Comerford) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Fix-It and Forget-It Healthy Slow Cooker Cookbook 150 Whole Food Recipes for Paleo, Vegan, Gluten-Free, and Diabetic-Friendly… (Hope Comerford)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 167,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/How To Cure Diabetes Type I  II Within 72 Hrs (Biswaroop Roy Chowdhury) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "How To Cure Diabetes Type I  II Within 72 Hrs (Biswaroop Roy Chowdhury)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 122,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/How-to-Completely-Reverse-Diabetes-in-as-Little-as-14-Days + 7 Bonuses (DiabetesFree.org) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "How-to-Completely-Reverse-Diabetes-in-as-Little-as-14-Days + 7 Bonuses (DiabetesFree.org)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 537,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Lets Explore Diabetes With Owls (David Sedaris) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Lets Explore Diabetes With Owls (David Sedaris)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 37,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Life without Diabetes The Definitive Guide to Understanding and Reversing Type 2 Diabetes {Australia  New Zealand Edition} (Roy Taylor) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Life without Diabetes The Definitive Guide to Understanding and Reversing Type 2 Diabetes {Australia  New Zealand Edition} (Roy Taylor)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 71,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Reverse Diabetes How to Lower Your Blood Sugar and Reverse Diabetes Naturally (Katherine Brewer) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Reverse Diabetes How to Lower Your Blood Sugar and Reverse Diabetes Naturally (Katherine Brewer)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 64,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/Stop Prediabetes Now The Ultimate Plan to Lose Weight and Prevent Diabetes (Jack Challem  Ron Hunninghake M.D.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Stop Prediabetes Now The Ultimate Plan to Lose Weight and Prevent Diabetes (Jack Challem  Ron Hunninghake M.D.)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 306,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/The Diabetes Code Cookbook  Delicious, Healthy, Low-Carb Recipes to Manage Your Insulin and Prevent and Reverse Type 2… (Jason Fung Alison Maclean) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Diabetes Code Cookbook  Delicious, Healthy, Low-Carb Recipes to Manage Your Insulin and Prevent and Reverse Type 2… (Jason Fung Alison Maclean)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 211,
+   "domain": "nutrition",
+   "tags": [
+    "diabet",
+    "carb"
+   ]
+  },
+  {
+   "rel": "糖尿病/The Diabetes Handbook Understand and Manage Type 1 and Type 2 Diabetes (Rosemary Walker, Graham Toms) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Diabetes Handbook Understand and Manage Type 1 and Type 2 Diabetes",
+   "author": "Rosemary Walker, Graham Toms",
+   "ext": ".pdf",
+   "pages": 208,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/The Everything Guide to the Insulin Resistance Diet Lose Weight, Reverse Insulin Resistance, and Stop Pre-Diabetes (Marie Feldman, Jodi Dalyai) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "The Everything Guide to the Insulin Resistance Diet Lose Weight, Reverse Insulin Resistance, and Stop Pre-Diabetes",
+   "author": "Marie Feldman, Jodi Dalyai",
+   "ext": ".epub",
+   "pages": 188,
+   "domain": "nutrition",
+   "tags": [
+    "resistance",
+    "diet",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/The Inflammation Syndrome The Complete Nutritional Program to Prevent and Reverse Heart Disease, Arthritis, Diabetes,… (Jack Challem) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Inflammation Syndrome The Complete Nutritional Program to Prevent and Reverse Heart Disease, Arthritis, Diabetes,… (Jack Challem)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 274,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/The Low-Starch Diabetes Solution - Six Steps to Optimal Control of Your Adult-Onset (Type 2) Diabetes (Rob Thompson, Dana Carpender) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The Low-Starch Diabetes Solution - Six Steps to Optimal Control of Your Adult-Onset (Type 2) Diabetes",
+   "author": "Rob Thompson, Dana Carpender",
+   "ext": ".pdf",
+   "pages": 257,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/The pH Miracle for Diabetes The Revolutionary Diet Plan for Type 1 and Type 2 Diabetics (Robert O. Young, Shelley Redford Young) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The pH Miracle for Diabetes The Revolutionary Diet Plan for Type 1 and Type 2 Diabetics",
+   "author": "Robert O. Young, Shelley Redford Young",
+   "ext": ".pdf",
+   "pages": 358,
+   "domain": "nutrition",
+   "tags": [
+    "diet",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "糖尿病/There Is a Cure for Diabetes The Tree of Life 21-Day+ Program (Gabriel Cousens) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "There Is a Cure for Diabetes The Tree of Life 21-Day+ Program (Gabriel Cousens)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 193,
+   "domain": "nutrition",
+   "tags": [
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/(Ebook-Pdf) Vegetarian Nutrition.pdf",
+   "title": "(Ebook-Pdf) Vegetarian Nutrition",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 14,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/(eBook-PDF)_nutrition_type_2_diabetes_and_diet.pdf",
+   "title": "(eBook-PDF)_nutrition_type_2_diabetes_and_diet",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 14,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diet",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/(Nutrition and Health) David J. Goldstein - The Management of Eating Disorders and Obesity -Humana Press.pdf",
+   "title": "(Nutrition and Health) David J. Goldstein - The Management of Eating Disorders and Obesity -Humana Press",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 449,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "obesity",
+    "eat"
+   ]
+  },
+  {
+   "rel": "营养学/(nutrition) Diabetes and Your Diet.pdf",
+   "title": "(nutrition) Diabetes and Your Diet",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 24,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diet",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/(nutrition) Diet and Diabetes.pdf",
+   "title": "(nutrition) Diet and Diabetes",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 4,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diet",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/00016 - Nutrition and Diabetes, Pathophysiology and Managmen.pdf",
+   "title": "00016",
+   "author": "Nutrition and Diabetes, Pathophysiology and Managmen",
+   "ext": ".pdf",
+   "pages": 497,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/101 Tips on Nutrition for People with Diabetes.epub",
+   "title": "101 Tips on Nutrition for People with Diabetes",
+   "author": "",
+   "ext": ".epub",
+   "pages": 3,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/=-Encyclopedia of Diets - A Guide to Health and Nutrition.pdf",
+   "title": "=-Encyclopedia of Diets",
+   "author": "A Guide to Health and Nutrition",
+   "ext": ".pdf",
+   "pages": 1115,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diet"
+   ]
+  },
+  {
+   "rel": "营养学/american diabetes association guide to nutrition therapy for diabetes.pdf",
+   "title": "american diabetes association guide to nutrition therapy for diabetes",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 576,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/Autonomic Nervous System and Homeopathy Personalized Nutrition.epub",
+   "title": "Autonomic Nervous System and Homeopathy Personalized Nutrition",
+   "author": "",
+   "ext": ".epub",
+   "pages": 21,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/Encyclopedia of Foods A Guide to Healthy Nutrition.pdf",
+   "title": "Encyclopedia of Foods A Guide to Healthy Nutrition",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 529,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/Feed Your Soul Nutritional Wisdom to Lose Weight Permanently and Live Fulfilled.pdf",
+   "title": "Feed Your Soul Nutritional Wisdom to Lose Weight Permanently and Live Fulfilled",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 194,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/Frost - Nutritional Management Of Diabetes Mellitus - 1St Edition (2003).pdf",
+   "title": "Frost - Nutritional Management Of Diabetes Mellitus - 1St Edition (2003)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 271,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/gibet.Nutrition.and.Type.2.Diabetes.Etiology.and.Prevention.pdf",
+   "title": "gibet.Nutrition.and.Type.2.Diabetes.Etiology.and.Prevention",
+   "author": "",
+   "ext": ".pdf",
+   "pages": null,
+   "domain": "nutrition",
+   "tags": [
+    "prevention",
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/Humana Press Alcohol, Nutrition and Health Consequences (2013).pdf",
+   "title": "Humana Press Alcohol, Nutrition and Health Consequences (2013)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 571,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/Indian Foods AAPI's Guide to Health, Nutrition, Diabetes 99p 9788177643251 8177643258.pdf",
+   "title": "Indian Foods AAPI's Guide to Health, Nutrition, Diabetes 99p 9788177643251 8177643258",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 99,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/Life Cycle Nutrition 2011.pdf",
+   "title": "Life Cycle Nutrition 2011",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 367,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/Metabolic & Therapeutic Aspects of Amino Acids in Clinical Nutrition (CRC, 2003).pdf",
+   "title": "Metabolic & Therapeutic Aspects of Amino Acids in Clinical Nutrition",
+   "author": "CRC, 2003",
+   "ext": ".pdf",
+   "pages": 778,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "metabol",
+    "clinical"
+   ]
+  },
+  {
+   "rel": "营养学/Nutrition and Diabetes.pdf",
+   "title": "Nutrition and Diabetes",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 497,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/Nutrition Assessment Clinical and Research Applications (Nancy Munoz Melissa Bernstein) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Nutrition Assessment Clinical and Research Applications (Nancy Munoz Melissa Bernstein)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 542,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "assessment",
+    "clinical"
+   ]
+  },
+  {
+   "rel": "营养学/Nutrition Essentials for Mental Health (Leslie Korn) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Nutrition Essentials for Mental Health (Leslie Korn)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 46,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/Nutrition in patients with Type 2 diabetes.pdf",
+   "title": "Nutrition in patients with Type 2 diabetes",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 13,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/Nutrition Therapy in Diabetes Mellitus.pdf",
+   "title": "Nutrition Therapy in Diabetes Mellitus",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 25,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/Nutritional and Metabolic Bases of Cardiovascular Disease - M. Mancini, et al., (Wiley-Blackwell, 2011) WW.pdf",
+   "title": "Nutritional and Metabolic Bases of Cardiovascular Disease",
+   "author": "M. Mancini, et al., (Wiley-Blackwell, 2011) WW",
+   "ext": ".pdf",
+   "pages": 481,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "metabol"
+   ]
+  },
+  {
+   "rel": "营养学/Nutritional Concerns in Recreation, Exercise, and Sport-Mantesh.pdf",
+   "title": "Nutritional Concerns in Recreation, Exercise, and Sport-Mantesh",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 368,
+   "domain": "nutrition",
+   "tags": [
+    "exercise",
+    "nutrition",
+    "eat"
+   ]
+  },
+  {
+   "rel": "营养学/Nutritional management of Diabetes Mellitus.pdf",
+   "title": "Nutritional management of Diabetes Mellitus",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 271,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/reshaping agriculture for nutrition and health.pdf",
+   "title": "reshaping agriculture for nutrition and health",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 230,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/Sports Nutrition for Health Professionals (2015).pdf",
+   "title": "Sports Nutrition for Health Professionals (2015)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 433,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "营养学/Staying_Healthy_with_Nutrition-_rev_The_Complete_Guide_to_Diet_and_Nutritional_Medicine.epub",
+   "title": "Staying_Healthy_with_Nutrition-_rev_The_Complete_Guide_to_Diet_and_Nutritional_Medicine",
+   "author": "",
+   "ext": ".epub",
+   "pages": 56,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diet"
+   ]
+  },
+  {
+   "rel": "营养学/The Inflammation Syndrome - The Complete Nutritional Program To Prevent And Reverse Heart Disease, Arthritis, Diabetes, Allergies, And Asthma(1).pdf",
+   "title": "The Inflammation Syndrome - The Complete Nutritional Program To Prevent And Reverse Heart Disease, Arthritis, Diabetes, Allergies, And Asthma(1)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 272,
+   "domain": "nutrition",
+   "tags": [
+    "nutrition",
+    "diabet"
+   ]
+  },
+  {
+   "rel": "营养学/The_21-Day_Big_Muscle_Plan_The_No-BS_Training_and_Nutrition_Program_for_Rapid_Muscle_Growth.epub",
+   "title": "The_21-Day_Big_Muscle_Plan_The_No-BS_Training_and_Nutrition_Program_for_Rapid_Muscle_Growth",
+   "author": "",
+   "ext": ".epub",
+   "pages": 21,
+   "domain": "nutrition",
+   "tags": [
+    "training",
+    "nutrition"
+   ]
+  },
+  {
+   "rel": "身体的智慧/Bodily changes in pain, hunger, fear, and rage (1915) (Walter B. Cannon) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Bodily changes in pain, hunger, fear, and rage (1915) (Walter B. Cannon)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 33,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "身体的智慧/Body Wisdom The Use And Training Of The Human Body (Lessac, Arthur) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Body Wisdom The Use And Training Of The Human Body",
+   "author": "Lessac, Arthur",
+   "ext": ".pdf",
+   "pages": 383,
+   "domain": "emotion",
+   "tags": [
+    "training"
+   ]
+  },
+  {
+   "rel": "身体的智慧/Healing Trauma - A Pioneering Program for Restoring the Wisdom of Your Body (Peter A. Levine) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Healing Trauma - A Pioneering Program for Restoring the Wisdom of Your Body (Peter A. Levine)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 117,
+   "domain": "emotion",
+   "tags": [
+    "trauma"
+   ]
+  },
+  {
+   "rel": "身体的智慧/Kemetic diet. Ancient african wisdom for health of mind, body and spirit (Ashby Sebai Muata) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Kemetic diet. Ancient african wisdom for health of mind, body and spirit (Ashby Sebai Muata)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 10,
+   "domain": "emotion",
+   "tags": [
+    "diet"
+   ]
+  },
+  {
+   "rel": "身体的智慧/The wisdom of the body (Walter B. Cannon) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "The wisdom of the body (Walter B. Cannon)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 315,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "身体的智慧/Wisdom in the Body The Craniosacral Approach to Essential Health (Revised) (Kern, Michael) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Wisdom in the Body The Craniosacral Approach to Essential Health (Revised) (Kern, Michael)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 26,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "身体的智慧/Wisdom of the Body Moving An Introduction to Body-Mind Centering (Linda Hartley) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+   "title": "Wisdom of the Body Moving An Introduction to Body-Mind Centering (Linda Hartley)",
+   "author": "",
+   "ext": ".pdf",
+   "pages": 372,
+   "domain": "emotion",
+   "tags": []
+  },
+  {
+   "rel": "身体的智慧/Womens Bodies, Womens Wisdom (Christiane Northrup M.D.) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+   "title": "Womens Bodies, Womens Wisdom (Christiane Northrup M.D.)",
+   "author": "",
+   "ext": ".epub",
+   "pages": 39,
+   "domain": "emotion",
+   "tags": []
+  }
+ ]
+}

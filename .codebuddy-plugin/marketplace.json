@@ -1,0 +1,18 @@
+{
+  "name": "health-coaching-experts",
+  "description": "健康教练团队公开市场：基于 500+ 部专业著作提炼的自包含循证知识库",
+  "owner": {
+    "name": "快乐布丁",
+    "email": "happybuddy@example.com"
+  },
+  "plugins": [
+    {
+      "name": "health-coaching-team",
+      "source": "./plugins/health-coaching-team",
+      "description": "Six domain experts in emotion, behavior change, exercise prescription, nutrition, psychometrics and urban health, built on self-contained evidence references distilled from 500+ professional works.",
+      "version": "2.1.0",
+      "homepage": "https://github.com/blessyouli/health-psychology-experts-market",
+      "repository": "https://github.com/blessyouli/health-psychology-experts-market"
+    }
+  ]
+}
